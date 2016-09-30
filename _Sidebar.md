@@ -10,9 +10,11 @@
 
 **Technical**
 - [Code](Code)
-- [Release notes](Release notes)
+- [Release notes](Release)
 - [Library](Library)
 - [Service](Service)
+- [FAQ](FAQ)
+)
 
 **About**
 - [Team](Team)
