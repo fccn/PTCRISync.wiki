@@ -1,5 +1,5 @@
 PTCRISync
 - [Architecture](Architecture)
-- Procedures
+- [Procedures](Procedures)
 
 Implement
