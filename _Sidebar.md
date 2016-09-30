@@ -6,6 +6,6 @@
 - [Procedures](Procedures)
 - [Scenarios](Scenarios)
 
-**[Adhere](Adhere)**
+**[Use the library](Library)**
 
 **[FAQ](FAQ)**
