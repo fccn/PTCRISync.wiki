@@ -18,4 +18,4 @@
 **About**
 - [Team](Team)
 - [Community](Community)
-- [Media](Media)
+- [Media](https://ptcris.pt/category/noticias/)
