@@ -12,3 +12,13 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [Export works](Export)
 - [Import works](ImportWorks)
 - [Import updates](ImportUpdates)
+
+### Technical Details
+- [Source code]()
+- [Release notes]()
+- [PTCRISync as a library](Library)
+
+### About
+- [Team]()
+- [Community]()
+- [Media]()
