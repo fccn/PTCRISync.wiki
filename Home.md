@@ -17,6 +17,8 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [Source code]()
 - [Release notes]()
 - [PTCRISync as a library](Library)
+- [PTCRISync as a service](Service)
+- [FAQ](FAQ)
 
 ### About
 - [Team]()
