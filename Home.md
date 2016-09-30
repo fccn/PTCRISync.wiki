@@ -6,8 +6,9 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 ### The Framework
 - [Overview](Overview)
 - [Architecture](Architecture)
+- [Requirements](Requirements)
 
-### The Synchronization Procedures
+### API Documentation
 - [Export works](Export)
 - [Import works](ImportWorks)
 - [Import updates](ImportUpdates)
