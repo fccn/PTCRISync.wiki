@@ -2,3 +2,12 @@
 
 ## Welcome to the PTCRISync wiki!
 This wiki is designed to provide documentation regarding the PTCRISync framework.
+
+### The Framework
+- [Overview](Overview)
+- [Architecture](Architecture)
+
+### The Synchronization Procedures
+- [Export works](Export)
+- [Import works](ImportWorks)
+- [Import updates](ImportUpdates)
