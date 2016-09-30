@@ -14,7 +14,7 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [Import updates](ImportUpdates)
 
 ### Technical Details
-- [Source code]()
+- [Source code](https://github.com/haslab/PTCRISync)
 - [Release notes]()
 - [PTCRISync as a library](Library)
 - [PTCRISync as a service](Service)
