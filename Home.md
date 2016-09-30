@@ -14,10 +14,11 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [Import updates](Procedures#Import-Updates)
 
 ### Technical Details
-- [Source code](https://github.com/haslab/PTCRISync)
-- [Release notes](https://github.com/haslab/PTCRISync/blob/master/README.md)
 - [PTCRISync as a library](Library)
 - [PTCRISync as a service](Service)
+- [Source code](https://github.com/haslab/PTCRISync)
+- [License](https://github.com/haslab/PTCRISync/blob/master/LICENSE)
+- [Release notes](https://github.com/haslab/PTCRISync/blob/master/README.md)
 - [FAQ](FAQ)
 
 ### About
