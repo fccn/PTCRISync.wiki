@@ -15,7 +15,7 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 
 ### Technical Details
 - [Source code](https://github.com/haslab/PTCRISync)
-- [Release notes]()
+- [Release notes](https://github.com/haslab/PTCRISync/blob/master/README.md)
 - [PTCRISync as a library](Library)
 - [PTCRISync as a service](Service)
 - [FAQ](FAQ)
