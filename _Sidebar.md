@@ -1,11 +1,20 @@
-**[Overview](Home)**
-
 **PTCRISync**
+- [Overview](Overview)
 - [Requirements](Requirements)
 - [Architecture](Architecture)
-- [Procedures](Procedures)
-- [Scenarios](Scenarios)
 
-**[Use the library](Library)**
+**API**
+- [Export works](Export)
+- [Import works](ImportWorks)
+- [Import Updates](ImportUpdates)
 
-**[FAQ](FAQ)**
+**Technical**
+- [Code](Code)
+- [Release notes](Release notes)
+- [Library](Library)
+- [Service](Service)
+
+**About**
+- [Team](Team)
+- [Community](Community)
+- [Media](Media)
