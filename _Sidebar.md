@@ -4,9 +4,9 @@
 - [Architecture](Architecture)
 
 **API**
-- [Export works](Export)
-- [Import works](ImportWorks)
-- [Import Updates](ImportUpdates)
+- [Export works](Procedures#Export)
+- [Import works](Procedures#Import-Works)
+- [Import updates](Procedures#Import-Updates)
 
 **Technical**
 - [Code](https://github.com/haslab/PTCRISync)
