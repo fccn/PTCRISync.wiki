@@ -10,7 +10,7 @@
 
 **Technical**
 - [Code](https://github.com/haslab/PTCRISync)
-- [Release notes](Release)
+- [Release notes](https://github.com/haslab/PTCRISync/blob/master/README.md)
 - [Library](Library)
 - [Service](Service)
 - [FAQ](FAQ)
