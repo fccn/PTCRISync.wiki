@@ -15,6 +15,7 @@
 - [License](https://github.com/haslab/PTCRISync/blob/master/LICENSE)
 - [Release notes](https://github.com/haslab/PTCRISync/blob/master/README.md)
 - [FAQ](FAQ)
+
 **About**
 - [Team](Team)
 - [Community](Community)
