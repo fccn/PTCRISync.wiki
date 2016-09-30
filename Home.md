@@ -9,9 +9,9 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [Requirements](Requirements)
 
 ### API Documentation
-- [Export works](Export)
-- [Import works](ImportWorks)
-- [Import updates](ImportUpdates)
+- [Export works](Procedures#Export)
+- [Import works](Procedures#ImportWorks)
+- [Import updates](Procedures#ImportUpdates)
 
 ### Technical Details
 - [Source code](https://github.com/haslab/PTCRISync)
