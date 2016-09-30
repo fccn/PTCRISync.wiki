@@ -23,4 +23,4 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 ### About
 - [Team]()
 - [Community]()
-- [Media]()
+- [Media](https://ptcris.pt/category/noticias/)
