@@ -14,7 +14,6 @@
 - [Library](Library)
 - [Service](Service)
 - [FAQ](FAQ)
-)
 
 **About**
 - [Team](Team)
