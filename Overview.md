@@ -1,4 +1,4 @@
-Overview of the PTCRISync.
+PTCRISync aims to keep user profiles at the local system with corresponding ORCID profiles.
 
 ### What it needs
 * Access to the ORCID [Member Api](https://orcid.org/organizations/integrators/API)
