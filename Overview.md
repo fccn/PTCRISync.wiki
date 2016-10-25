@@ -8,9 +8,9 @@ PTCRISync aims to keep user profiles at the local system with corresponding ORCI
 * A fine control on the assignment of external unique identifiers (at least one id, no overlapping ids)
 
 ### What it can do
-* Keep the selected local works up-to-date in the user's ORCID profile
-* Notify the user of new unique works found in the ORCID profile
-* Notify the user of new external identifiers for know works found in the ORCID profile
+* Keep the selected local works up-to-date in the user's ORCID profile ([export works](Procedures#Export))
+* Notify the user of new unique works found in the ORCID profile ([import works](Procedures#Import-Works))
+* Notify the user of new external identifiers for know works found in the ORCID profile ([import updates](Procedures#Import-Updates))
 
 ### What it cannot do
 * It cannot modify ORCID works created by the user or other sources
