@@ -1,6 +1,5 @@
 **PTCRISync**
 - [Overview](Overview)
-- [Requirements](Requirements)
 - [Architecture](Architecture)
 
 **API**
