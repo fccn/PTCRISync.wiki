@@ -6,7 +6,6 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 ### The Framework
 - [Overview](Overview)
 - [Architecture](Architecture)
-- [Requirements](Requirements)
 
 ### API Documentation
 - [Export works](Procedures#Export)
