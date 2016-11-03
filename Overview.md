@@ -24,6 +24,8 @@ The main challenge in the design of this framework stems from fundamental differ
 * Synchronize works without valid external identifiers
 * Synchronize productions othar than works (yet)
 
+### Who should use it
+
 ### Where to start
 * The architecture
 * The synchronization procedures
