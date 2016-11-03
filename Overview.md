@@ -33,3 +33,4 @@ The main challenge in the design of this framework stems from fundamental differ
 ### Further reading
 * The methodology, published
 * The formal model
+* The technical report, superseded by this wiki
