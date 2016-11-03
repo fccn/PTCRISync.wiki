@@ -1,11 +1,14 @@
 **PTCRISync**
 - [Overview](Overview)
 - [Architecture](Architecture)
+- [Synchronization procedures](Procedures)
 
 **API**
 - [Export works](Procedures#Export)
 - [Import works](Procedures#Import-Works)
 - [Import updates](Procedures#Import-Updates)
+- [Import invalid](Procedures#Import-Invalid)
+- [Import counter](Procedures#Import-Counter)
 
 **Technical**
 - [Library](Library)
