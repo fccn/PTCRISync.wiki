@@ -31,6 +31,7 @@ The main challenge in the design of this framework stems from fundamental differ
 * Technical details
 
 ### Further reading
-* The methodology, published
-* The formal model
+* The published description of the PTCRIS framework
+* The methodology followed in the development of PTCRISync
+* The formal model, that allowed for the automatic verification of the properties and the automatic generation of the scenarios
 * The technical report, superseded by this wiki
