@@ -27,19 +27,19 @@ The update stage is two-phased in order to avoid potential conflicts: the first 
 
 ### Performance
 
-This procedure performs a single `GET` call to the API to obtain the work summaries and `PUT` or `POST` calls for each of the local input works. Additionally, `DELETE` calls can also be performed to remove spurious works. The procedure only fails if the initial `GET` fails, otherwise individual failures are reported in the output mapping. No asynchronous workers are used.
+This procedure performs a single `GET` call to the API to obtain the work summaries and `PUT` or `POST` calls for each of the input local works. Additionally, `DELETE` calls can also be performed to remove spurious works. The procedure only fails if the initial `GET` fails, otherwise individual failures are reported in the output mapping. No asynchronous workers are used.
 
 ## import works
 
-Discovers new valid works in an ORCID profile given a set of known local CRIS productions. Each returned work results from a work group at ORCID (merged into as a single work) whose external identifiers do no match any local productions. To import updates for works with shared external identifiers [import updates](#import-updates) should be used instead.
+Discovers new valid works in an ORCID profile given a set of known local CRIS productions. Each returned work results from a work group at ORCID (merged into as a single work) whose external identifiers do no match any local productions. To import updates for works with shared external identifiers the [_import updates_](#import-updates) procedure should be used instead.
 
-Currently, these creation notifications simply take the shape of ORCID works themselves (representing a merged work group). The group merging selects the meta-data of the preferred work and the external identifiers of the whole group (see {@link ORCIDHelper#groupToWork(WorkGroup)}). The selection of the meta-data from a group could be changed without affecting the correction of the procedure.
+The group merging selects the meta-data of the preferred work and the external identifiers of the whole group. The selection of the meta-data from a group could be changed without affecting the correction of the procedure.
 
-Since the put-code attribute is used as a local key of each work, it is null for these creation notifications (and not the put-code of the remote ORCID works that gave origin to it). Since only the external identifiers of the local productions are used to search for matches, the remainder meta-data of the input local works could be left null.
+Since the put-code attribute is used as a local key of each work, it is null for the returned works (and not the put-code of the remote ORCID works that gave origin to it). Since only the external identifiers of the local productions are used to search for matches, the remainder meta-data of the input local works could be left null.
 
-ORCID works without minimal quality are ignored by this procedure. Currently, the quality criteria forces the existence of external identifiers, the title, publication year and publication type (see {@link ORCIDHelper#hasMinimalQuality(Work)}). Works that do not match the criteria can be imported with {@link #importInvalid(ORCIDClient, List, ProgressHandler)}. Note that currently group merging simply collects the meta-data (other than the external identifiers) from the preferred work, which is used in the quality assessment.
+ORCID works without minimal quality are ignored by this procedure. Currently, the quality criteria forces the existence of external identifiers, the title, publication year and publication type. Works that do not match the criteria can be imported with the [_import invalid_](#import-invalid) procedure. Note that currently group merging simply collects the meta-data (other than the external identifiers) from the preferred work, which is used in the quality assessment.
 
-This procedure performs a GET call to the API to obtain the summaries and an additional GET call for each work identified as valid. The procedure only fails if the initial GET fails. Asynchronous workers are used for getting the full works.
+This procedure performs a `GET` call to the API to obtain the summaries and an additional `GET` call for each work identified as valid. The procedure only fails if the initial `GET` fails. Asynchronous workers are used for getting the full works.
 
 ### Requires
 
