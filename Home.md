@@ -24,6 +24,7 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [FAQ](FAQ)
 
 ### About
+- [Certified implementations]()
 - [Team]()
 - [Community]()
 - [Media](https://ptcris.pt/category/noticias/)
