@@ -25,6 +25,7 @@ The main challenge in the design of this framework stems from fundamental differ
 * Synchronize productions othar than works (yet)
 
 ### Who should use it
+PTCRISync should be used by CRIS service managers and developers who wish to use ORCID as a central hub for the synchronization of research outputs.
 
 ### Where to start
 * The architecture
