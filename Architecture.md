@@ -4,7 +4,7 @@ PTCRISync architecture
 
 ## Requirements for CRIS services
 
-## Quality Criteria
+## Quality criteria
 
 Every PTCRISync procedure relies on a quality criteria over the productions that are to be synchronized, including for the remote ORCID works that are to be imported and for the local CRIS productions that are to be exported.
 
