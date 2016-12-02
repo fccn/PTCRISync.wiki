@@ -4,11 +4,11 @@
 - [Synchronization procedures](Procedures)
 
 **API**
-- [Export works](Procedures#Export)
-- [Import works](Procedures#Import-Works)
-- [Import updates](Procedures#Import-Updates)
-- [Import invalid](Procedures#Import-Invalid)
-- [Import counter](Procedures#Import-Counter)
+- [Export works](Procedures#export)
+- [Import works](Procedures#import-works)
+- [Import updates](Procedures#import-updates)
+- [Import invalid](Procedures#import-invalid)
+- [Import counter](Procedures#import-counter)
 
 **Technical**
 - [Library](Library)
