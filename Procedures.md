@@ -1,4 +1,4 @@
-Synchronization procedures.
+Synchronization procedures
 ==========
 
 ## export ([_javadoc_](http://haslab.github.io/PTCRISync/pt/ptcris/PTCRISync.html#export-pt.ptcris.ORCIDClient-java.util.List-pt.ptcris.handlers.ProgressHandler-))
@@ -59,12 +59,11 @@ This procedure performs a `GET` call to the API to obtain the summaries and an a
 
 ## import updates ([_javadoc_]())
 
-Discovers updates to existing local CRIS productions in an ORCID profile. For each work group at ORCID (merged into as a single work), finds matching local productions (i.e., those with shared external identifiers and creates an updated work point to a known local production if not already up to date. To import works without shared external identifiers, the [_import works_](#import-works) procedure should be used instead.
+Discovers updates to existing local CRIS productions in an ORCID profile.
+
+Each returned work results from a work group at ORCID (merged into as a single work) whose external identifiers match a local productions but that introduces new external identifiers not known locally, referring to the local production that is to be updated. To import works without shared external identifiers, the [_import works_](#import-works) procedure should be used instead.
 
 These works contain only the meta-data that needs to be updated locally. Currently, only the introduction of newly found external identifiers is considered (i.e., those that were already present in the local productions that is being updated are removed from the returned updates).
-
-The put-code attribute is used as a local key of each CRIS productions. This means that the returned works representing the updates have the put-code of the local production that is to be updated (and not the put-code of the ORCID works that gave origin to it).
-
 
 ### Requires
 
@@ -76,7 +75,7 @@ The put-code attribute is used as a local key of each CRIS productions. This mea
 
 * The procedure returns every work group, merged as a single group, whose external identifiers match an input local production and contains additional unknown external identifiers.
 
-* The returned works assign to a matching local production the newly found external identifiers of every grouped work,  while the remainder meta-data fields are returned null.
+* The returned works assign to a matching local production the fields which need be updated. Currently, only newly found external identifiers are returned, the remainder meta-data fields being set to null.
 
 * Since only external identifiers are being collected from the ORCID works, the quality criteria is not enforced on remote ORCID works.
 
@@ -86,10 +85,26 @@ The put-code attribute is used as a local key of each CRIS productions. This mea
 
 This procedure simply performs a `GET` call to the API to obtain the summaries, since the remainder meta-data is irrelevant.
 
-## import invalid ([_javadoc_]())
+## import invalid ([_javadoc_](http://haslab.github.io/PTCRISync/pt/ptcris/PTCRISync.html#importInvalid-pt.ptcris.ORCIDClient-java.util.List-pt.ptcris.handlers.ProgressHandler-))
+
+Discovers new invalid works (that do not pass the quality criteria) in an ORCID profile given a set of known local CRIS productions, as well as the causes for invalidity (which are defined [here](http://haslab.github.io/PTCRISync/pt/ptcris/utils/ORCIDHelper.html)). Other than the criteria, the behavior is similar to that of the [import works](import-works) procedure. Note that currently group merging simply collects the meta-data (other than the external identifiers) from the preferred work, which is used in the quality assessment.
 
 ### Requires
 
+* The procedure expects the CRIS service to provide the local productions in the ORCID schema, in particular encoding productions as works. Since only the external identifiers of the local productions are used to search for ORCID matches, the remainder meta-data of the input local productions could be left null.
+
+* The put-code of these local productions is expected to be used as local key identifiers, but these are actually disregarded by this procedure since the newly found works will not refer to any of the existing local productions.
+
 ### Ensures
 
+* The procedure returns every work group, merged as a single group, whose external identifiers do not match any of the input local productions.
+
+* The merging algorithm collects the external identifiers of every grouped work, and the meta-data of the work of that group selected as preferred by the user.
+
+* Only works that pass a minimal quality criteria are returned by the procedure.
+
+* Since the put-code attribute is used as a local key of each work, it is null for the returned works (and not the put-code of the remote ORCID works that gave origin to it). 
+
 ### Performance
+
+This procedure performs a `GET` call to the API to obtain the summaries and an additional `GET` call for each work identified as invalid. The procedure only fails if the initial `GET` fails. Asynchronous workers are used for getting the full works.
