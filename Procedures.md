@@ -31,7 +31,7 @@ This procedure performs a single `GET` call to the API to obtain the work summar
 
 ## import works
 
-Discovers new valid works in an ORCID profile given a set of known local CRIS productions. Creates creation notifications for each work group at ORCID (merged into as a single work by the {@link ORCIDHelper helper}) without matching local productions (i.e., those without shared {@link ExternalIdentifier external identifiers}). To import updates for works with shared external identifiers {@link #importUpdates(ORCIDClient, List, ProgressHandler)} should be used instead.
+Discovers new valid works in an ORCID profile given a set of known local CRIS productions. Each returned work results from a work group at ORCID (merged into as a single work) whose external identifiers do no match any local productions. To import updates for works with shared external identifiers [import updates](#import-updates) should be used instead.
 
 Currently, these creation notifications simply take the shape of ORCID works themselves (representing a merged work group). The group merging selects the meta-data of the preferred work and the external identifiers of the whole group (see {@link ORCIDHelper#groupToWork(WorkGroup)}). The selection of the meta-data from a group could be changed without affecting the correction of the procedure.
 
