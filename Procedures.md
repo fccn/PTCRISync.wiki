@@ -35,7 +35,7 @@ This procedure performs a single `GET` call to the API to obtain the work summar
 
 Discovers new valid works in an ORCID profile given a set of known CRIS productions. Each returned work results from a work group at ORCID (merged into as a single work) whose external identifiers do no match any local productions. To import updates for works with shared external identifiers the [_import updates_](#import-updates) procedure should be used instead.
 
-The group merging selects the meta-data of the preferred work and the external identifiers of the whole group. The selection of the meta-data from a group could be changed without affecting the correction of the procedure.
+The group merging collects the meta-data of the work of the group selected as preferred by the user and the external identifiers of the whole group. The selection of the meta-data from a group could be changed without affecting the correction of the procedure.
 
 ORCID works that do not pass the PTCRISync [quality criteria](Architecture#quality-criteria) are ignored by this procedure. Works that do not match the criteria can be retrieved with the [_import invalid_](#import-invalid) procedure. Note that currently group merging simply collects the meta-data (other than the external identifiers) from the preferred work, which is used in the quality assessment.
 
