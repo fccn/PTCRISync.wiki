@@ -21,11 +21,13 @@ The update stage is two-phased in order to avoid potential conflicts: the first 
 
 ### Ensures
 
-* The procedure reports the status for each of the input local works, identifying them by the provided local put-code, including the ORCID error if the process failed. These are defined [here](http://haslab.github.io/PTCRISync/pt/ptcris/PTCRISyncResult.html)
+* The procedure reports the status for each of the input local works, identifying them by the provided local put-code, including the ORCID error if the process failed. These are defined [here](http://haslab.github.io/PTCRISync/pt/ptcris/PTCRISyncResult.html).
+
+* If every work is exported successfully, the procedure guarantees that the set of works in the ORCID profile sourced by the CRIS is exactly that which was passed to the procedure.
 
 ### Performance
 
-This procedure performs a single GET call to the API to obtain the summaries and PUT or POST calls for each of the local input works. Additionally, DELETE calls can also be performed. The procedure only fails if the initial GET fails, otherwise individual failures are reported in the output. No asynchronous workers are used.
+This procedure performs a single `GET` call to the API to obtain the work summaries and `PUT` or `POST` calls for each of the local input works. Additionally, `DELETE` calls can also be performed to remove spurious works. The procedure only fails if the initial `GET` fails, otherwise individual failures are reported in the output mapping. No asynchronous workers are used.
 
 ## import works
 
