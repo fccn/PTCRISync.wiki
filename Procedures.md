@@ -1,7 +1,8 @@
 Synchronization procedures
 ==========
 
-## export ([_javadoc_](http://haslab.github.io/PTCRISync/pt/ptcris/PTCRISync.html#export-pt.ptcris.ORCIDClient-java.util.List-pt.ptcris.handlers.ProgressHandler-))
+## export 
+([_javadoc_](http://haslab.github.io/PTCRISync/pt/ptcris/PTCRISync.html#export-pt.ptcris.ORCIDClient-java.util.List-pt.ptcris.handlers.ProgressHandler-))
 
 Exports a list of local CRIS productions to an ORCID profile. This procedure essentially manages the works in the ORCID profile that are sourced by the CRIS.
 
@@ -29,7 +30,8 @@ The update stage is two-phased in order to avoid potential conflicts: the first 
 
 This procedure performs a single `GET` call to the API to obtain the work summaries and `PUT` or `POST` calls for each of the input local productions. Additionally, `DELETE` calls can also be performed to remove spurious works. The procedure only fails if the initial `GET` fails, otherwise individual failures are reported in the output mapping. No asynchronous workers are used.
 
-## import works ([_javadoc_](http://haslab.github.io/PTCRISync/pt/ptcris/PTCRISync.html#importWorks-pt.ptcris.ORCIDClient-java.util.List-pt.ptcris.handlers.ProgressHandler-))
+## import works 
+([_javadoc_](http://haslab.github.io/PTCRISync/pt/ptcris/PTCRISync.html#importWorks-pt.ptcris.ORCIDClient-java.util.List-pt.ptcris.handlers.ProgressHandler-))
 
 Discovers new valid works in an ORCID profile given a set of known CRIS productions. Each returned work results from a work group at ORCID (merged into as a single work) whose external identifiers do no match any local productions. To import updates for works with shared external identifiers the [_import updates_](#import-updates) procedure should be used instead.
 
@@ -57,7 +59,8 @@ ORCID works without minimal quality are ignored by this procedure. Currently, th
 
 This procedure performs a `GET` call to the API to obtain the summaries and an additional `GET` call for each work identified as valid. The procedure only fails if the initial `GET` fails. Asynchronous workers are used for getting the full works.
 
-## import updates ([_javadoc_]())
+## import updates 
+([_javadoc_](http://haslab.github.io/PTCRISync/pt/ptcris/PTCRISync.html#importUpdates-pt.ptcris.ORCIDClient-java.util.List-pt.ptcris.handlers.ProgressHandler-))
 
 Discovers updates to existing local CRIS productions in an ORCID profile.
 
@@ -85,7 +88,8 @@ These works contain only the meta-data that needs to be updated locally. Current
 
 This procedure simply performs a `GET` call to the API to obtain the summaries, since the remainder meta-data is irrelevant.
 
-## import invalid ([_javadoc_](http://haslab.github.io/PTCRISync/pt/ptcris/PTCRISync.html#importInvalid-pt.ptcris.ORCIDClient-java.util.List-pt.ptcris.handlers.ProgressHandler-))
+## import invalid 
+([_javadoc_](http://haslab.github.io/PTCRISync/pt/ptcris/PTCRISync.html#importInvalid-pt.ptcris.ORCIDClient-java.util.List-pt.ptcris.handlers.ProgressHandler-))
 
 Discovers new invalid works (that do not pass the quality criteria) in an ORCID profile given a set of known local CRIS productions, as well as the causes for invalidity (which are defined [here](http://haslab.github.io/PTCRISync/pt/ptcris/utils/ORCIDHelper.html)). Other than the criteria, the behavior is similar to that of the [import works](#import-works) procedure. Note that currently group merging simply collects the meta-data (other than the external identifiers) from the preferred work, which is used in the quality assessment.
 
@@ -109,7 +113,8 @@ Discovers new invalid works (that do not pass the quality criteria) in an ORCID 
 
 This procedure performs a `GET` call to the API to obtain the summaries and an additional `GET` call for each work identified as invalid. The procedure only fails if the initial `GET` fails. Asynchronous workers are used for getting the full works.
 
-## import counter ([_javadoc_](http://haslab.github.io/PTCRISync/pt/ptcris/PTCRISync.html#importCounter-pt.ptcris.ORCIDClient-java.util.List-pt.ptcris.handlers.ProgressHandler-))
+## import counter 
+([_javadoc_](http://haslab.github.io/PTCRISync/pt/ptcris/PTCRISync.html#importCounter-pt.ptcris.ORCIDClient-java.util.List-pt.ptcris.handlers.ProgressHandler-))
 
 Counts new valid works in an ORCID profile given a set of known local CRIS productions, following the criteria of the [import works](#import-works] procedure.
 
