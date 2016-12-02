@@ -4,6 +4,12 @@ PTCRISync architecture
 
 ## Requirements for CRIS services
 
+## External identifiers and production matching
+
+The main conceptual difference between ORCID that typical CRIS services is that ORCID assumes works that share external identifiers to represent the same production. PTCRISync builds on this notion _matching_ local CRIS productions with remote  ORCID works based solely on these unique external identifiers. The set of supported identifiers is the same as the one supported by [ORCID](https://members.orcid.org/api/supported-work-identifiers).
+
+The PTCRISync [synchronization procedures](Procedures) rely on this matching both the identify remote ORCID works that need to be updated, to identify novel productions that need be imported or updates to the existing ones.
+
 ## Group merging
 
 The main conceptual difference between ORCID that typical CRIS services is that ORCID automatically groups productions that are considered the same into a single group. Two productions are considered the same if they share an external identifier, and this relation is transitive. In the ORCID web interface, the user is able to select which work of the group is preferred, which is the one that will be publicly displayed in the profile.
