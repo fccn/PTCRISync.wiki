@@ -7,9 +7,9 @@ Exports a list of local CRIS productions to an ORCID profile. This procedure ess
 
 The procedure detects every CRIS sourced work in the ORCID profile that matches any local work that is being exported; if there is no matching local work, the ORCID work is deleted from the profile. Otherwise it will be updated with the meta-data of one of the matching local works. Finally, for local works without any matching ORCID work new ORCID works are created. The matching is performed by detecting shared external ids.
 
-Export has two modes of execution: in regular mode in, the ORCID works are only updated if the meta-data is not up-to-date; in forced model works are always update. Currently, the title, publication year and type are considered when testing whether up-to-date.
+Export has two modes of execution: in regular mode in, the ORCID works are only updated if the meta-data is not up-to-date; in forced mode works are always updated. Currently, the title, publication year and type are considered when testing whether works are up-to-date.
 
-The update stage must be two-phased in order to avoid potential conflicts: the first phase removes external identifiers that are obsolete from the CRIS sourced works, so that there are no conflicts with the new ones inserted in the second phase.
+The update stage is two-phased in order to avoid potential conflicts: the first phase removes external identifiers that are obsolete from the CRIS sourced works, so that there are no conflicts with the new ones inserted in the second phase.
 
 ### Requires
 
@@ -21,7 +21,7 @@ The update stage must be two-phased in order to avoid potential conflicts: the f
 
 ### Ensures
 
-* The procedure reports the status for each of the input local works, identifying them by the provided local put-code, including the ORCID error if the process failed. See {@link PTCRISyncResult} for the codes.
+* The procedure reports the status for each of the input local works, identifying them by the provided local put-code, including the ORCID error if the process failed. These are defined [here](http://haslab.github.io/PTCRISync/pt/ptcris/PTCRISyncResult.html)
 
 ### Performance
 
