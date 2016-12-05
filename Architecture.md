@@ -1,4 +1,5 @@
-PTCRISync architecture
+PTCRISync Architecture
+==========
 
 ## Overview
 (_WIP_)
