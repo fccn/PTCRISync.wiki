@@ -10,13 +10,15 @@ PTCRISync Architecture
 * Persistent notion of "synched"
 * Run export . import
 
-## ORCID Data Model
+## ORCID Service
 
 ORCID is a community-based service that aims to provide a registry of unique researcher identifiers (an ORCID iD) and a method of linking research outputs to these identifiers, based on data collected from external sources. Since an ORCID user profile is populated by these different external sources automatically, a user profile typically contains different works that actually describe the same research output (possibly containing different or even contradictory meta-data). The distinctive feature of the ORCID service is that, to ease the management of the profile, works that describe the same output are grouped together, showing only the preferred one in the web interface overview (more on this process [below](Architecture#external-identifiers-production-matching-and-groups)). 
 
+### Data model
+
 Although ORCID supports several types of research activities in a user profile, which CRIS services may also be interested in synchronizing, the current version of PTCRISync (v0.2) deals solely with research productions (i.e., ORCID [_works_]). The synchronization of the remainder activities is [work in progress]. Thus, for the purpose of PTCRISync, an ORCID user profile is simply a set of works. ORCID uses `putcodes` to uniquely identify activities within a user profile.
 
-## External identifiers, production matching and groups
+### External identifiers, production matching and groups
 
 The main conceptual difference between ORCID and typical CRIS services is that ORCID assumes that works that share external identifiers represent the same production and thus are grouped together. The grouping mechanism is quite simple, and just assumes that two works are similar if, and only if, they share an external identifier or there is another work that is similar to both. Essentially, this recursive definition considers two works to be similar if, and only if, they share directly or indirectly (via transitivity) some external identifier. As of version 2.0 of ORCID, these groups are now intrinsic to the ORCID data schema. 
 
@@ -26,7 +28,7 @@ The ORCID service forbids works from the same source to share external identifie
 
 PTCRISync builds on this notion _matching_ local CRIS productions with remote  ORCID works based solely on these unique external identifiers. The set of supported identifiers is the same as the one supported by [ORCID](https://members.orcid.org/api/supported-work-identifiers). The PTCRISync [synchronization procedures](Procedures) rely on this matching both the identify remote ORCID works that need to be updated, to identify novel productions that need be imported or updates to the existing ones.
 
-## ORCID Member API
+### ORCID Member API
 
 The synchronization framework propagates information to the user’s ORCID profile through its RESTful API. ORCID provides two distinguished APIs: one that is public and another that is reserved for members. This report abstracts some of the technicalities of the API access, including the connection to the ORCID server, the OAuth authentication protocol for accessing the member API and the manipulation of the returned data in XML format6. The public API allows any user or service to read the public profile of a user, given his ORCID iD, an operation that will be denoted by getActivities(oid : String) : ActivitiesSummary. As already stated, the user profile contains only summaries of the research activities; once a putcode of a work is known, it can be used to retrieve the complete work record, which will be denoted by getWork(oid : String, putcode : String) : Work. The member API allows member services to add and remove information from the user’s ORCID profile. It also allows reading information from the user’s profile that the user has set as semi-private, unlike the public API that reads only public items. As of version 2.0 of the ORCID API, the member API allows services to add, update and delete works, represented respectively, by addWork(oid : String, work : Work), updateWork(oid : String, putcode : String, work : Work) and deleteWork(oid : String, putcode : String). Works added by a member service will automatically have their source set to that member; a fundamental constraint is that a member service may only update and delete works whose source is itself. The service is also unable to directly modify the set of preferred works selected by the user, although that may happen indirectly if a preferred work is deleted from the ORCID profile, or if a new work unifies two groups of similar works, which may only have one preferred work. Due to this fact, the impact of an update is not the same as a delete/create sequence of operations. In the latter case, it is not always clear how the new preferred work of the group is selected by the ORCID service (i.e., how the grouped works are ordered).
 
