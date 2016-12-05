@@ -19,15 +19,22 @@ Although ORCID supports several types of research activities in a user profile, 
 ## External identifiers, production matching and groups
 (_wip_)
 
+The main conceptual difference between ORCID that typical CRIS services is that ORCID assumes works that share external identifiers to represent the same production. PTCRISync builds on this notion _matching_ local CRIS productions with remote  ORCID works based solely on these unique external identifiers. The set of supported identifiers is the same as the one supported by [ORCID](https://members.orcid.org/api/supported-work-identifiers).
+
+The PTCRISync [synchronization procedures](Procedures) rely on this matching both the identify remote ORCID works that need to be updated, to identify novel productions that need be imported or updates to the existing ones.
+
+
+
+
+
 The ORCID service forbids works from the same source to share UIDs: if an external source tries to add a work with a UID that is shared with a previous work an error is returned. The ORCID team also expects most of the works in its database have at least one UID associated, so the API forces every work that is introduced to have some UID assigned, even if it is an identifier that only makes sense for the external source.
 
 The grouping mechanism is quite simple, and just assumes two works are similar if, and only if, they share an external identifier or there is another work that is similar to both. Essentially, this recursive definition considers two works to be similar if, and only if, they share directly or indirectly (via transitivity) some external identifier. As of version 2.0 of ORCID, these groups are now intrinsic to the ORCID data schema. 
 
 Each group is comprised by a set of work summaries and a set of external identifiers: this set aggregates the external identifiers from all the works in the group. The collection of work summaries within a group is ordered: the first work of the collection is considered to be the one preferred by the user. To retrieve the complete meta-data of a work, the user must first find its internal identifier and then explicitly request it (more on the ORCID API below). However, the synchronization framework is, in general, oblivious to the meta-data and focuses mainly on harvesting UIDs from ORCID profiles. Thus, it is in general not required to be aware of the complete meta-data of the work. Concretely, the algorithm shall require the work’s putcode, its internal identifier which uniquely identifies it in an ORCID profile; its external identifiers, a (possibly empty) set of external UIDs, such as a DOI, EID or ISBN; and its source of information, which can be the user himself or any other external source associated with ORCID, such as Scopus, CrossRef, or one of the PTCRIS services. 
 
-The main conceptual difference between ORCID that typical CRIS services is that ORCID assumes works that share external identifiers to represent the same production. PTCRISync builds on this notion _matching_ local CRIS productions with remote  ORCID works based solely on these unique external identifiers. The set of supported identifiers is the same as the one supported by [ORCID](https://members.orcid.org/api/supported-work-identifiers).
 
-The PTCRISync [synchronization procedures](Procedures) rely on this matching both the identify remote ORCID works that need to be updated, to identify novel productions that need be imported or updates to the existing ones.
+
 
 ## ORCID Member API
 
