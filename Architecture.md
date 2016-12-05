@@ -11,17 +11,15 @@ PTCRISync Architecture
 * Run export . import
 
 ## ORCID Data Model
-(_WIP_)
 
-An ORCID user profile is populated by different external sources automatically, and thus a user profile typically contains different works that actually describe the same research output (possibly containing different or even contradictory meta-data). The distinctive feature of the ORCID service is that, to ease the management of the profile, works that describe the same output are grouped together, showing only the preferred one in the web interface overview (more on this process below). 
+ORCID is a community-based service that aims to provide a registry of unique researcher identifiers (an ORCID iD) and a method of linking research outputs to these identifiers, based on data collected from external sources. Since an ORCID user profile is populated by these different external sources automatically, a user profile typically contains different works that actually describe the same research output (possibly containing different or even contradictory meta-data). The distinctive feature of the ORCID service is that, to ease the management of the profile, works that describe the same output are grouped together, showing only the preferred one in the web interface overview (more on this process [below]). 
 
 Although ORCID supports several types of research activities in a user profile, which CRIS services may also be interested in synchronizing, the current version of PTCRISync (v0.2) deals solely with research productions (i.e., ORCID [_works_]). The synchronization of the remainder activities is [work in progress]. Thus, for the purpose of PTCRISync, an ORCID user profile is simply a set of works. 
 
-The ORCID service forbids works from the same source to share UIDs: if an external source tries to add a work with a UID that is shared with a previous work an error is returned. The ORCID team also expects most of the works in its database have at least one UID associated, so the API forces every work that is introduced to have some UID assigned, even if it is an identifier that only makes sense for the external source.
-
-
-## External identifiers and production matching
+## External identifiers, production matching and groups
 (_wip_)
+
+The ORCID service forbids works from the same source to share UIDs: if an external source tries to add a work with a UID that is shared with a previous work an error is returned. The ORCID team also expects most of the works in its database have at least one UID associated, so the API forces every work that is introduced to have some UID assigned, even if it is an identifier that only makes sense for the external source.
 
 The grouping mechanism is quite simple, and just assumes two works are similar if, and only if, they share an external identifier or there is another work that is similar to both. Essentially, this recursive definition considers two works to be similar if, and only if, they share directly or indirectly (via transitivity) some external identifier. As of version 2.0 of ORCID, these groups are now intrinsic to the ORCID data schema. 
 
