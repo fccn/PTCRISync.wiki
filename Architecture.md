@@ -17,6 +17,8 @@ ORCID is a community-based service that aims to provide a registry of unique res
 ### Data model
 The ORCID data model is described by a XSD [schema](https://github.com/ORCID/ORCID-Source/tree/master/orcid-model). This data model supports the registration of various relevant research activities, including research outputs, funding projects and profissional career. As of PTCRISync [v0.2](https://github.com/haslab/PTCRISync/releases/tag/v0.2), version [2.0rc2](https://github.com/ORCID/ORCID-Source/tree/master/orcid-model/src/main/resources/record_2.0_rc2) of the ORCID data model is supported. Moreover, PTCRISync v0.2 handles solely the synchronization of research productions (i.e., ORCID [_works_](https://members.orcid.org/api/supported-work-types)). The synchronization of the remainder activities is [work in progress]. Thus, for the purpose of PTCRISync, an ORCID user profile is simply a set of works. 
 
+The ORCID schema supports both the definition of (full) works and work summaries. The latter contain information regarding external identifiers, titles, production type and publication dates. The former contain additional meta-data like contributors, 
+
 ORCID uses `putcodes` to uniquely identify activities within a user profile. Activities and summaries...  Often the meta-data of the summaries suffices for the synchronization algorithms (see [below]). Reference to the ORCID schema..
 
 ### External identifiers, production matching and groups
