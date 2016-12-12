@@ -2,6 +2,8 @@
 - [Overview](Overview)
 - [Architecture](Architecture)
 - [Synchronization procedures](Synchronization-Procedures)
+- [ORCID Service](ORCID-Overview)
+- [CRIS Requirements](CRIS-Requirements)
 
 **API**
 - [Export works](Synchronization-Procedures#export)
