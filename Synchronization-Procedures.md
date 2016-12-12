@@ -17,6 +17,8 @@ The IMPORT procedure does not change the ORCID user profile, managing only the n
 This mode is targeted for CRIS services that intend to be ORCID sources and export their productions to ORCID, ensuring that other CRIS services can harvest them. The general principle is that every production selected to be exported in the CRIS profile should be inserted as a new work in the ORCID profile and then automatically kept up-to-date. 
 The EXPORT procedure does not change the input CRIS user profile p and manages only works on the ORCID profile whose source is the CRIS service. The ORCID profile is updated through its API, given the ORCID iD stored in p. 
 
+### Sync
+
 These modes are supported by separate synchronization procedures, [export](Export-Works) for the former and [import works](Import-Works) and [updates](Import-Updates) for the latter. A CRIS service may choose to implement only one of the modes (e.g., RCAAP is only concerned with exporting outputs, while the SARIs are concerned with harvesting outputs) or the conjunction of both (e.g., the CV management system DeGóis). In the latter case, EXPORT must be executed prior to IMPORT, since running the EXPORT procedure may change the grouping of works. 
 
 ## Group merging
