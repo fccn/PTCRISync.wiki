@@ -6,14 +6,16 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 ### The Framework
 - [Overview](Overview)
 - [Architecture](Architecture)
+- [ORCID service](ORCID-Overview)
+- [CRIS Requirements](CRIS-Requirements)
 - [Synchronization procedures](Synchronization-Procedures)
 
 ### API Documentation
-- [Export works](Synchronization-Procedures#export)
-- [Import works](Synchronization-Procedures#import-works)
-- [Import updates](Synchronization-Procedures#import-updates)
-- [Import invalid](Synchronization-Procedures#import-invalid)
-- [Import counter](Synchronization-Procedures#import-counter)
+- [Export works](Export-Works)
+- [Import works](Import-Works)
+- [Import updates](Import-Updates)
+- [Import invalid](Import-Invalid)
+- [Import counter](Import-Counter)
 
 ### Technical Details
 - [PTCRISync as a library](Library)
