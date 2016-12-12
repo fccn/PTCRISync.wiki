@@ -3,7 +3,7 @@ ORCID Service Overview
 
 ORCID is a community-based service that aims to provide a registry of unique researcher identifiers (an ORCID iD) and a method of linking research outputs to these identifiers, based on data collected from external sources. Since an ORCID user profile is populated by these different external sources automatically, a user profile typically contains different works that actually describe the same research output (possibly containing different or even contradictory meta-data). The distinctive feature of the ORCID service is that, to ease the management of the profile, works that describe the same output are grouped together, showing only the preferred one in the web interface overview (more on this process [below](Architecture#external-identifiers-production-matching-and-groups)). 
 
-### Data model
+## Data model
 The ORCID data model is described by a XSD [schema](https://github.com/ORCID/ORCID-Source/tree/master/orcid-model). This data model supports the registration of various relevant research activities, including research outputs, funding projects and profissional career. As of PTCRISync [v0.2](https://github.com/haslab/PTCRISync/releases/tag/v0.2), version [2.0rc2](https://github.com/ORCID/ORCID-Source/tree/master/orcid-model/src/main/resources/record_2.0_rc2) of the ORCID data model is supported. Moreover, PTCRISync v0.2 handles solely the synchronization of research productions (i.e., ORCID [_works_](https://members.orcid.org/api/supported-work-types)). The synchronization of the remainder activities is [work in progress]. Thus, for the purpose of PTCRISync, an ORCID user profile is simply a set of works. 
 
 The ORCID schema supports both the definition of (full) works and work _summaries_. The latter contain information regarding external identifiers, titles, production type and publication dates. The former contain additional meta-data like contributors, venue information and a short description. The synchronization algorithms will often rely solely on work summaries to avoid the retrieval of full complete works, which would have a toll on performance (see [below]()).
@@ -12,7 +12,7 @@ ORCID uses `putcodes` to uniquely identify activities within a user profile. The
 
 Each activity is also assigned with a [_visibility_](http://support.orcid.org/knowledgebase/articles/124518-orcid-visibility-settings) setting, restricting who can access that information. Visibility may be public (can be viewed by anyone), limited to trusted parties (can be viewed by parties to which the user has granted read privileges) or private (is visible only to the user).
 
-### External identifiers, production matching and groups
+## External identifiers, production matching and groups
 
 The main conceptual difference between ORCID and typical CRIS services is that ORCID groups together works that are considered to represent the same production. The grouping mechanism is quite simple, and just assumes that two works are similar if, and only if, they share an _external identifier_ or there is another work that is similar to both. Essentially, this recursive definition considers two works to be similar if, and only if, they share directly or indirectly (via transitivity) some external identifier. External identifiers are [standard identifiers](https://members.orcid.org/api/supported-work-identifiers) (e.g., DOI codes) that are assumed to uniquely identify productions. As of version 2.0 of the ORCID [schema](https://github.com/ORCID/ORCID-Source/tree/master/orcid-model/src/main/resources/record_2.0_rc2), these groups are now intrinsic to the ORCID data model. 
 
@@ -22,7 +22,7 @@ The ORCID service forbids works from the same source to share external identifie
 
 PTCRISync builds on this notion of _matching_ local CRIS productions with remote ORCID works based solely on these external identifiers. The set of supported identifiers is the [same](https://members.orcid.org/api/supported-work-identifiers) as the one supported by ORCID. The PTCRISync [synchronization procedures](Procedures) rely on this matching both to identify local works that need to be updated and to identify productions that are yet to be represented locally.
 
-### ORCID Member API
+## ORCID Member API
 
 ORCID provides two distinguished APIs: one that is public and another that is reserved for members. The public API allows any user or service to read the public profile of a user, while the Member API allows clients to add and remove information from the user’s ORCID profile. If allowed by the ORCID user, it is also able to read information from the user’s profile set as semi-private (_Trusted Parties_), unlike the public API that reads only public items. As of version 2.0 of the ORCID API, the member API allows services to add, update and delete works. Interested services can register to Member credentials [here](http://orcid.org/content/register-client-application).
 
