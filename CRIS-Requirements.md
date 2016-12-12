@@ -1,8 +1,11 @@
 Requirements for CRIS services
 ================
 
-### ORCID Communication
-Register for a client; required scopes.
+(Which services should use PTCRISync)
+
+## ORCID Communication
+
+A CRIS service interested in using PTCRISync to synchronize it research outputs should register for the ORCID Member API, which allows clients to modify information of an ORCID's user's profile (rather than only reading). The client secret provided to the CRIS should then be used to request to the user an authorization code. For the purpose of PTCRISync, the scope of this request must be at least `/activities/update`, otherwise the procedures will not be able to update the user's ORCID profile. Moreover, `/read-limited` privileges are also recommended, otherwise activities with limited visibility may affect the correctness of the synchronization procedures. For an overview of ORCID concepts and procedures relevant to PTCRISync, see [here](ORCID-Overview).
 
 It is also assumed that this profile contains the ORCID iD of the user. Thus, the synchronization procedures presented below take as input a user profile, and are not concerned with how it was obtained nor how it can be incorporated back to into the PTCRIS service database.
 
