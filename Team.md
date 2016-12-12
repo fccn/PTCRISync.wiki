@@ -4,5 +4,5 @@
   - ![ISCTE-IUL](icons/iscteiul.ico) [Ciência ISCTE-IUL](https://ciencia.iscte-iul.pt)
   - ![Ciência Vitae](icons/cienciavitae.png) [DeGóis](http://www.degois.pt) / [Ciência Vitae](https://degois3-db-clone.degois.pt/)
   - ![RCAAP](icons/rcaap.ico) [RCAAP](https://www.rcaap.pt/)
-  - ![RDPC](icons/uevora.ico) [RDPC da UÉvora](dspace.uevora.pt/rdpc/)
+  - ![RDPC](icons/uevora.ico) [RDPC da UÉvora](http://dspace.uevora.pt/rdpc/)
  
