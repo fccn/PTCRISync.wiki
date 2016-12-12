@@ -23,7 +23,7 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [Source code](https://github.com/haslab/PTCRISync)
 - [Technical documentation](http://haslab.github.io/PTCRISync/)
 - [License](https://github.com/haslab/PTCRISync/blob/master/LICENSE)
-- [Release notes](https://github.com/haslab/PTCRISync/blob/master/README.md)
+- [Release notes](https://github.com/haslab/PTCRISync/blob/master/NOTES.md)
 - [FAQ](FAQ)
 
 ### About
