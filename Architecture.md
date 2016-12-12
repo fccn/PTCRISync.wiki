@@ -21,7 +21,7 @@ The ORCID schema supports both the definition of (full) works and work _summarie
 
 ORCID uses `putcodes` to uniquely identify activities within a user profile. These are automatically generated for newly created works, and can be used to update existing works. 
 
-(Privacy)
+Each activity is also assigned with a [_visibility_](http://support.orcid.org/knowledgebase/articles/124518-orcid-visibility-settings) setting, restricting who can access that information. Visibility may be public (can be viewed by anyone), limited to trusted parties (can be viewed by parties to which the user has granted read privileges) or private (is visible only to the user).
 
 ### External identifiers, production matching and groups
 
@@ -35,7 +35,7 @@ PTCRISync builds on this notion of _matching_ local CRIS productions with remote
 
 ### ORCID Member API
 
-ORCID provides two distinguished APIs: one that is public and another that is reserved for members. The public API allows any user or service to read the public profile of a user, while the Member API allows clients to add and remove information from the user’s ORCID profile. It also allows reading information from the user’s profile that the user has set as semi-private, unlike the public API that reads only public items. As of version 2.0 of the ORCID API, the member API allows services to add, update and delete works. Interested services can register to Member credentials [here](http://orcid.org/content/register-client-application).
+ORCID provides two distinguished APIs: one that is public and another that is reserved for members. The public API allows any user or service to read the public profile of a user, while the Member API allows clients to add and remove information from the user’s ORCID profile. If allowed by the ORCID user, it is also able to read information from the user’s profile set as semi-private (_Trusted Parties_), unlike the public API that reads only public items. As of version 2.0 of the ORCID API, the member API allows services to add, update and delete works. Interested services can register to Member credentials [here](http://orcid.org/content/register-client-application).
 
 The Member API relies on a 3-legged [OAuth](https://members.orcid.org/api/tokens-through-3-legged-oauth-authorization) authentication protocol between the ORCID service, the user and the Member client (i.e., the interested CRIS service). Once the CRIS service is registered as a Member, the following "dance" is performed to access the data from a user's ORCID profile: get an [authorization code](https://members.orcid.org/api/get-oauthauthorize) from the user, use the authorization code to request an [access token](https://members.orcid.org/api/get-oauthtoken) from the ORCID service, and use the tokens to perform [calls](https://members.orcid.org/api/tutorials) to the Member API. Authorization codes are requested for specific _scopes_ that restrict the permissions of the client. These [scopes](https://members.orcid.org/api/orcid-scopes) involve permissions to read, update activities and update the user's biographic information. As of version 0.2, PTCRISync does not require permissions to update biographic information. 
 
