@@ -28,6 +28,6 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 
 ### About
 - [Certified implementations](Implementations)
-- [Team]()
-- [Community]()
+- [Team](Team)
+- [Contacts](Contacts)
 - [Media](https://ptcris.pt/category/noticias/)
