@@ -8,12 +8,4 @@ The main functionality of PTCRISync is to synchronized user profiles of interest
 * The PTCRISync library (see a [description](Synchronization-Procedures) of the synchronization procedures)
 * The user, which acts directly on both the CRIS and ORCID profiles, and grants privileges to PTCRISync
 
-## Overview
-(_WIP_)
-
-* Synchronizes at profile level
-* Suggests updates to the local CRIS profile
-* Updates remote ORCID works source by the CRIS
-* Persistent notion of "synched"
-* Run export . import
-
+To encapsulate the communication with ORCID, PTCRISync relies on an third-party [ORCID client]().
