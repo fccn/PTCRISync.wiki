@@ -65,3 +65,10 @@ The user is not able to directly act on the productions on this pane. Local work
 Note that these alerts report productions that can not be synchronized due to lack of meta-data quality, and not productions that failed to synchronize when the procedures were run.
 
 ### De-synchronization
+
+The `Synchronized` pane presents the status of the productions being actively synchronized, and allows the user to deactivate this process. A timestamp with the last time each production was synchronized (i.e., the procedures were run successfully with over the production) is also presented.
+
+The user is able to select multiple productions that are to be de-synchronized. Once the `Update` button is clicked, the behavior of the systems is the same as the `Synchronize` button on the `Synchronization` pane.
+
+![](screens/09.png)
+
