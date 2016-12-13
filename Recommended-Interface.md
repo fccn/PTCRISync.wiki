@@ -13,10 +13,10 @@ The interface recommended by PTCRISync proposes two main pages accessible to the
 * A `Productions` page, where the local productions are presented, as well as whether they are being actively `synchronized` 
 * A `Synchronization` page, where the user can inspect notification and manage the synchronization of the profile with ORCID
 
-The latter is expected to present three panes:
-* A "to synchronize" pane, that presents productions that can be potentially synchronized
-* An "alert" pane, which presents productions that cannot be synchronized due to lack of quality
-* A "synchronized" pane, presenting information about productions that are already synchronized
+The latter is expected to present three distinct panes:
+* A `to synchronize` pane, that presents productions that can be `synchronized` but have not yet been selected
+* An `alerts` pane, that presents productions that cannot be set `synchronized` due to lack of quality
+* A `synchronized` pane, that presents productions that are already `synchronized` and allows their de-selection
 
 Below a reference implementation is presented.
 
