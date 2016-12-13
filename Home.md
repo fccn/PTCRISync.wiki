@@ -28,7 +28,6 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [FAQ](FAQ)
 - Usage [scenarios](Scenarios) 
 - [Published description](https://f1000research.com/articles/4-181/)
-- Development [methodology](Methodology)
 - Formal consistency model ([v0.5](ptcris_v05.als))
 - Technical report (superseded by this wiki, [v0.5](report_v05.pdf))
 
@@ -36,5 +35,6 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 ### About
 - [Certified implementations](Implementations)
 - [Team](Team)
+- Development [methodology](Methodology)
 - [Contacts](Contacts)
 - [Media](https://ptcris.pt/category/noticias/)
