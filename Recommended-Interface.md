@@ -9,10 +9,15 @@ The PTCRISync framework recommends an interface that matches the functionalities
 
 ## Recommended interface
 
-The interface recommended by PTCRISync handles the synchronization of the profile with ORCID through a "Synchronization" menu, with three panes:
+The interface recommended by PTCRISync regards two main pages accessible to the user:
+* A "Productions" page, where the local CRIS productions are presents, as well as their synchronization status
+* A "Synchronization" page, to handle the synchronization of the profile with ORCID
+
+The latter is expected to present three panes:
 * A "to synchronize" pane, that presents productions that can be potentially synchronized
 * An "alert" pane, which presents productions that cannot be synchronized due to lack of quality
 * A "synchronized" pane, presenting information about productions that are already synchronized
+
 
 This synchronization menu must be disable until the profile is connected with the ORCID iD of the user.
 ![](screens/01.png)
