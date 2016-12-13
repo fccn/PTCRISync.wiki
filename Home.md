@@ -27,13 +27,13 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [License](https://github.com/haslab/PTCRISync/blob/master/LICENSE)
 - [Release notes](https://github.com/haslab/PTCRISync/blob/master/NOTES.md)
 - [FAQ](FAQ)
-- [Scenarios](Scenarios) 
+- Usage [scenarios](Scenarios) 
 - [Published description](https://f1000research.com/articles/4-181/)
-- [Formal model](tech/ptcris_v0_4_3.als)
-- [Techn report](tech/report_v0_4_3.pdf)
+- Formal consistency model ([v0.4.3](tech/ptcris_v0_4_3.als))
+- Technical report (superseded by this wiki, [v0.4.3](tech/report_v0_4_3.pdf))
 
 ### About
-- [Implementations](Implementations)
+- [Certified implementations](Implementations)
 - [Team](Team)
 - Development [methodology](Methodology)
 - [Contacts](Contacts)
