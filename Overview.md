@@ -37,6 +37,6 @@ PTCRISync should be used by CRIS service managers and developers who wish to use
 ### Further reading
 * Technical [documentation](http://haslab.github.io/PTCRISync/)
 * The [published description](https://f1000research.com/articles/4-181/) of the PTCRIS framework
-* The [methodology]() followed in the development of PTCRISync
+* The [methodology](Methodology) followed in the development of PTCRISync
 * The [formal model](), that allowed for the automatic verification of the properties and the automatic generation of the scenarios
 * The [technical report](), superseded by this wiki
