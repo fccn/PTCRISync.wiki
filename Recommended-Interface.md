@@ -33,7 +33,7 @@ The front end must implement a mechanism to obtain the _access token_ for a part
 
 ### Synchronizing
 
-Once the profile is connected to an ORCID iD, the `Synchronization` menu is enabled. Moreover, a notification with the number of novel productions detected in ORCID is also presented. The value results from adding the result of the [import counter](Import-Counter) procedure with the number of local productions that are not yet synchronized with ORCID (more on this [below]()). The import counter should be [run](Synchronization-Procedures#scheduling) when the `Productions` page is loaded, and requires the information needed to connect to the ORCID profile of the user, the complete set of local works, and a progress handler that reports the progress of the process.
+Once the profile is connected to an ORCID iD, the `Synchronization` menu is enabled. Moreover, a notification with the number of novel productions detected in ORCID is also presented. The value results from adding the result of the [import counter](Import-Counter) procedure with the number of local productions that are not yet synchronized with ORCID (more on this [below]()). The import counter should be [run](Synchronization-Procedures#scheduling) when the `Productions` page is loaded, and requires the information needed to connect to the ORCID profile of the user, the _complete_ set of local works, and a progress handler that reports the progress of the process.
 ![](screens/05.png)
 
 The `Synchronization` page should focus on the `to synchronize` pane on loading. Here should be listed:
@@ -43,22 +43,22 @@ The `Synchronization` page should focus on the `to synchronize` pane on loading.
 These should be clearly distinguished in the pane.
 ![](screens/06.png)
 
-The list of works that can be imported into the local profile is retrieved by the [import works](Import-Works) procedure, which should be [run](Synchronization-Procedures#scheduling) when the `Synchronization` page is loaded. The procedure requires information to connect with the user's ORCID profile, the complete set of local works, and a progress handler that reports the progress of the process.
+The list of works that can be imported into the local profile is retrieved by the [import works](Import-Works) procedure, which should be [run](Synchronization-Procedures#scheduling) when the `Synchronization` page is loaded. The procedure requires information to connect with the user's ORCID profile, the _complete_ set of local works, and a progress handler that reports the progress of the process.
 
 The list of local works that can be exported presents the local productions that are not being actively `synchronized`, i.e., the productions are not being kept up-to-date in the ORCID profile. The `to synchronize` pane presents a counter, that presents the same value as the one on the `Productions` page. Quick access to support is also recommended (top right here).
 
-The user is able to select multiple works that are to be selected as `synchronized`. Once the `Synchronize` button is pressed, the system should start by converting the notifications provided by the import works procedure, that were selected by the user, into concrete local productions. Then both these and the local productions that have been selected are added to the list of productions being actively `synchronized`. The [export works](Export-Works) procedure is then be [run](Synchronization-Procedures#scheduling) with this updated list, in order to export the newly synchronized productions to ORCID. 
+The user is able to select multiple works that are to be selected as `synchronized`. Once the `Synchronize` button is pressed, the system should start by converting the notifications provided by the import works procedure, that were selected by the user, into concrete local productions. Then both these and the local productions that have been selected are added to the list of productions being actively `synchronized`. The [export works](Export-Works) procedure is then be [run](Synchronization-Procedures#scheduling) with this updated list, in order to export the newly synchronized productions to ORCID. This procedure requires information to connect with the user's ORCID profile, the list of local works that are actively `synchronized`, and a progress handler that reports the progress of the process.
 
 If the process is successful, import works is [run](Synchronization-Procedures#scheduling) again to update the set of ORCID productions that are still considered new, and the `to synchronize` pane updated. If there are no more works to synchronize, the user is redirected back to the `Productions` page, where the actively `synchronized` works are flagged as so.
 ![](screens/04.png)
 
-If the export process fails due to an error on the ORCID service, an error message is presented to the user. Here the service may either implement an automatic retry, or expect the user to explicitly request the synchronization again.
+If the export process fails either due to a temporary failure on the ORCID service and the invalidity of a particular production (information returned by the export works procedure), an error message is presented to the user. Here the service may either implement an automatic retry, or expect the user to explicitly request the synchronization again.
 
 ![](screens/07.png)
 
 ### Alerts
 
-The `Alerts` pane presents to the user every work that cannot be imported/exported due to failing the [minimal quality]() test. Alerts on the ORCID side are detected with the [import invalid](Import-Invalid) works procedure; those on the local side are implement the rules enforced by the local service. The import procedure should be run when the pane is loaded, and requires the ORCID iD of the user, the complete set of local works, and a progress handler that reports the progress of the process. The page should also detail which meta-data fields cause the invalidity of the production.
+The `Alerts` pane presents to the user every work that cannot be imported/exported due to failing the [minimal quality](Synchronization-Procedures#quality-criteria) test imposed by PTCRISync. Alerts on the ORCID side are detected with the [import invalid](Import-Invalid) works procedure; those on the local side implement the rules enforced by the local service. The import procedure should be run when the pane is loaded, and requires information to connected with the user's ORCID profile, the _complete_ set of local works, and a progress handler that reports the progress of the process. The page should also detail which meta-data fields cause the invalidity of the production.
 
 ![](screens/08.png)
 
