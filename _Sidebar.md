@@ -5,8 +5,8 @@
 - [Architecture](Architecture)
 - [ORCID Service](ORCID-Overview)
 - [CRIS Requirements](CRIS-Requirements)
-- [Synchronization procedures](Synchronization-Procedures)
-- [Recommended interface](Recommended-Interface)
+- [Synchronization procedures](Procedures)
+- [Recommended interface](Interface)
 
 **API**
 - [Export works](Export-Works)
