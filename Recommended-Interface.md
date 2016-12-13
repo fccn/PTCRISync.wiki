@@ -25,11 +25,11 @@ Additionally, settings to manage the connection with the ORCID iD of the user sh
 The `Production` page presents the productions that currently exist in the local service. The synchronization menu (top right) must be disabled until the profile is connected with the ORCID iD of the user. Once productions are selected as `synchronized`, they will be flagged here as well. 
 ![](screens/01.png)
 
-The user should be able to connect/disconnect the profile with an ORCID iD.
-![](screens/03.png)
+The user must be able to connect/disconnect the profile with an ORCID iD. Moreover, it should be possible to completely disable the synchronization procedures, even if an ORCID iD has been provided.
+![](screens/02.png)
 
 The front end must implement a mechanism to obtain the _access token_ for a particular user, which requires a _landing page_ to retrieve the _authorization code_ to request the token to ORCID. The PTCRISync library [provides methods]() to support this process.
-![](screens/02.png)
+![](screens/03.png)
 
 ### Synchronizing
 
