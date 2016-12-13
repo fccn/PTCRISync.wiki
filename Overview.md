@@ -4,7 +4,7 @@
 
 PTCRISync is a synchronization framework developed in this context, that relies on [ORCID](http://orcid.org/) - a community-based service that aims to provide a registry of unique researcher identifiers (an ORCID iD) and a method of linking research outputs to these identifiers, based on data collected from external sources - as a central hub for information exchange between the various national systems (including CV management systems such as DeGóis, open access repositories such as RCAAP or SARI, and local CRIS systems) and international systems (WoK, Scopus, Datacite, etc), that shall enable researchers (or managers) to register once a given research output at one of the interconnected national systems, and automatically propagate that output to the remaining ones, thus ensuring global consistency of the stored information. 
 
-The main challenge in the design of this framework stems from fundamental differences between the data model of ORCID and that of most CRIS services. The specified synchronization framework operates at the user profile level, that is, it synchronizes user profiles from different CRIS services with the corresponding user profile from ORCID. The effective synchronization procedures are designed to keep the user profiles at ORCID and CRIS synchronized according to well-defined consistency constraints, and satisfy several "well-behavedness" properties, such as correctness or stability. A user interface to act as a frontend for these synchronization procedures is also proposed by PTCRISync.
+The main challenge in the design of this framework stems from fundamental differences between the data model of ORCID and that of most CRIS services. The specified synchronization framework operates at the user profile level, that is, it synchronizes user profiles from different CRIS services with the corresponding user profile from ORCID. The effective synchronization procedures are designed to keep the user profiles at ORCID and CRIS synchronized according to well-defined consistency constraints, and satisfy several "well-behavedness" properties, such as correctness or stability. A user interface to act as a front-end for these synchronization procedures is also proposed by PTCRISync.
 
 ### What it needs
 * Access to the ORCID [Member API](https://orcid.org/organizations/integrators/API)
@@ -22,14 +22,14 @@ The main challenge in the design of this framework stems from fundamental differ
 * It cannot modify ORCID works created by the user or other sources
 * Directly modify local works (follows a notification paradigm)
 * Synchronize works without valid external identifiers
-* Synchronize productions othar than works (yet)
+* Synchronize research activities other than productions/works (yet)
 
 ### Who should use it
 PTCRISync should be used by CRIS service managers and developers who wish to use ORCID as a central hub for the synchronization of research outputs.
 
 ### Where to start
-* The architecture
-* The synchronization procedures
+* The [architecture](Architecture) of PTCRISync
+* The actual [synchronization procedures](Procedures)
 * Scenarios that can be used both to clarify the synchronization procedures with all stakeholders, and to be used as test cases to verify the conformity of the implementation.
 * Technical details
 
