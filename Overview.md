@@ -14,9 +14,9 @@ The main challenge in the design of this framework stems from fundamental differ
 * A fine control on the assignment of [external unique identifiers](CRIS-Requirements#data-model) to local productions
 
 ### What it can do
-* Keep the selected local works up-to-date in the user's ORCID profile ([export works](Procedures#export))
-* Notify the user of new unique works found in the ORCID profile ([import works](Procedures#import-works))
-* Notify the user of new meta-data for known works found in the ORCID profile ([import updates](Procedures#import-updates))
+* Keep the selected local works up-to-date in the user's ORCID profile ([export works](Export-Works))
+* Notify the user of new unique works found in the ORCID profile ([import works](Import-Works))
+* Notify the user of new meta-data for known works found in the ORCID profile ([import updates](Import-Updates))
 
 ### What it cannot do
 * It cannot modify ORCID works created by the user or other sources
@@ -31,7 +31,7 @@ PTCRISync should be used by CRIS service managers and developers who wish to use
 * The [architecture](Architecture) of PTCRISync
 * An overview of relevant [ORCID](ORCID-Overview) concepts and [requirements](CRIS-Requirements) for adopting CRIS services
 * The actual [synchronization procedures](Procedures)
-* Scenarios that can be used both to clarify the synchronization procedures with all stakeholders, and to be used as test cases to verify the conformity of the implementation.
+* [Scenarios](Scenarios) that can be used both to clarify the synchronization procedures with all stakeholders, and to be used as test cases to verify the conformity of the implementation.
 * Technical details
 
 ### Further reading
