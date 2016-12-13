@@ -46,7 +46,7 @@ The list of works that can be imported into the local profile is retrieved by th
 
 The list of local works that can be exported presents the local productions that are not being actively "synchronized", i.e., the productions are passed on to the [export works](Export-Works) procedure. The "to synchronize" pane presents a counter, that counts the works to be imported and exported (this differs from the import counter at the "Synchronization" page, that considers only works to be imported). The quick access to support is also recommended (top right here).
 
-Once the "Synchronize" button is clicked, the [export works](Export-Works) procedure should be [run](). If the process is successful, import works is [run]() again, and the "to synchronize" pane updated. If there are no more works to synchronize, the user is redirected back to the "Productions" page, where the actively "synchronized" works are now flagged.
+Once the "Synchronize" button is clicked, the [export works](Export-Works) procedure should be [run](). If the process is successful, import works is [run]() again, and the "to synchronize" pane updated. If there are no more works to synchronize, the user is redirected back to the "Productions" page, where the actively "synchronized" works are now flagged. Every work that is selected to be imported/exported is added to the list of actively synchronized productions.
 
 ![](screens/01.png)
 
