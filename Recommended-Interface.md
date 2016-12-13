@@ -31,6 +31,11 @@ The front end must implement a mechanism to obtain the _access token_ for a part
 
 ### Synchronizing
 
-Once the profile is connected to an ORCID iD, the "Synchronization" menu is enabled. Moreover, it also presents a notification on the number of possible productions to be synchronized. This implements the [import counter](Import-Counter) procedure.
+Once the profile is connected to an ORCID iD, the "Synchronization" menu is enabled. Moreover, it also presents a notification on the number of possible productions to be synchronized. This implements the [import counter](Import-Counter) procedure. This should be run when the "Productions" page is loaded.
+![](screens/05.png)
 
-![](screens/04.png)
+The "Synchronization" page should focus on the "to synchronize" pane on loading. Here should be shown:
+* ORCID works that could be imported into the local profile
+* Local works that could be exported into the ORCID profile
+These should be clearly distinguished in the pane.
+![](screens/06.png)
