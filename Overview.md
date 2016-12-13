@@ -16,7 +16,7 @@ The main challenge in the design of this framework stems from fundamental differ
 ### What it can do
 * Keep the selected local works up-to-date in the user's ORCID profile ([export works](Procedures#export))
 * Notify the user of new unique works found in the ORCID profile ([import works](Procedures#import-works))
-* Notify the user of new external identifiers for know works found in the ORCID profile ([import updates](Procedures#import-updates))
+* Notify the user of new meta-data for known works found in the ORCID profile ([import updates](Procedures#import-updates))
 
 ### What it cannot do
 * It cannot modify ORCID works created by the user or other sources
