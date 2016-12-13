@@ -26,6 +26,12 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [License](https://github.com/haslab/PTCRISync/blob/master/LICENSE)
 - [Release notes](https://github.com/haslab/PTCRISync/blob/master/NOTES.md)
 - [FAQ](FAQ)
+- Usage [scenarios](Scenarios) 
+- The [published description](https://f1000research.com/articles/4-181/) of the PTCRIS framework
+- The [methodology](Methodology) followed in the development of PTCRISync
+- The formal model (last version [0.5](ptcris_v05.als))
+- The technical report (superseded by this wiki, last version [0.5](report_v05.pdf))
+
 
 ### About
 - [Certified implementations](Implementations)
