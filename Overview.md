@@ -7,9 +7,9 @@ PTCRISync is a synchronization framework developed in this context, that relies 
 The main challenge in the design of this framework stems from fundamental differences between the data model of ORCID and that of most CRIS services. The specified synchronization framework operates at the user profile level, that is, it synchronizes user profiles from different CRIS services with the corresponding user profile from ORCID. The effective synchronization procedures are designed to keep the user profiles at ORCID and CRIS synchronized according to well-defined consistency constraints, and satisfy several "well-behavedness" properties, such as correctness or stability. A user interface to act as a frontend for these synchronization procedures is also proposed by PTCRISync.
 
 ### What it needs
-* Access to the ORCID [Member Api](https://orcid.org/organizations/integrators/API)
-* The ability to convert research productions from/to the the ORCID schema (currently [2.0rc2](https://github.com/ORCID/ORCID-Source/tree/master/orcid-model/src/main/resources/record_2.0_rc2))
-* A persistent local notion of "synchronized production", for productions that are to be kept up-to-date
+* Access to the ORCID [Member API](https://orcid.org/organizations/integrators/API)
+* The ability to convert research productions from/to the ORCID schema (currently [2.0rc2](https://github.com/ORCID/ORCID-Source/tree/master/orcid-model/src/main/resources/record_2.0_rc2))
+* A persistent local notion of "synchronized production", for productions that are to be actively kept up-to-date
 * The ability to present notifications to the users to indicate newly found productions
 * A fine control on the assignment of external unique identifiers (at least one id, no overlapping ids)
 
