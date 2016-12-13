@@ -28,7 +28,7 @@ The `Production` page presents the productions that currently exist in the local
 The user must be able to connect/disconnect the profile with an ORCID iD. Moreover, it should be possible to completely disable the synchronization procedures, even if an ORCID iD has been provided.
 ![](screens/02.png)
 
-The front end must implement a mechanism to obtain the _access token_ for a particular user, which requires a _landing page_ to retrieve the _authorization code_ to request the token to ORCID. The PTCRISync library [provides methods]() to support this process.
+The front end must implement a mechanism to obtain the _access token_ for a particular user, which requires a _landing page_ to retrieve the _authorization code_ to request the token to ORCID. For details on how the "dance" is performed [here](ORCID-Overview#orcid-member-api). The PTCRISync library [provides methods]() to support this process.
 ![](screens/03.png)
 
 ### Synchronizing
