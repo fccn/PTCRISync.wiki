@@ -36,7 +36,7 @@ The front end must implement a mechanism to obtain the _access token_ for a part
 Once the profile is connected to an ORCID iD, the `Synchronization` menu is enabled. Moreover, a notification with the number of novel productions detected in ORCID is also presented. The value results from adding the result of the [import counter](Import-Counter) procedure with the number of local productions that are not yet synchronized with ORCID (more on this [below]()). The import counter should be [run](Synchronization-Procedures#scheduling) when the `Productions` page is loaded, and requires the information needed to connect to the ORCID profile of the user, the complete set of local works, and a progress handler that reports the progress of the process.
 ![](screens/05.png)
 
-The "Synchronization" page should focus on the "to synchronize" pane on loading. Here should be shown:
+The `Synchronization` page should focus on the `to synchronize` pane on loading. Here should be shown:
 * ORCID works that could be imported into the local profile
 * Local works that could be exported into the ORCID profile
 These should be clearly distinguished in the pane.
