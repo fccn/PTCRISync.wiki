@@ -39,6 +39,7 @@ Once the profile is connected to an ORCID iD, the `Synchronization` menu is enab
 The `Synchronization` page should focus on the `to synchronize` pane on loading. Here should be listed:
 * ORCID works that could be imported into the local profile
 * Local works that could be exported into the ORCID profile
+
 These should be clearly distinguished in the pane.
 ![](screens/06.png)
 
@@ -46,8 +47,9 @@ The list of works that can be imported into the local profile is retrieved by th
 
 The list of local works that can be exported presents the local productions that are not being actively `synchronized`, i.e., the productions are not being kept up-to-date in the ORCID profile. The `to synchronize` pane presents a counter, that presents the same value as the one on the `Productions` page. Quick access to support is also recommended (top right here).
 
-Once the "Synchronize" button is clicked, the [export works](Export-Works) procedure should be [run](Synchronization-Procedures#scheduling). If the process is successful, import works is [run](Synchronization-Procedures#scheduling) again, and the "to synchronize" pane updated. If there are no more works to synchronize, the user is redirected back to the "Productions" page, where the actively "synchronized" works are now flagged. Every work that is selected to be imported/exported is added to the list of actively synchronized productions.
+The user is able to select multiple works that are to be selected as `synchronized`. Once the `Synchronize` button is pressed, the system should start by converting the notifications provided by the import works procedure, that were selected by the user, into concrete local productions. Then both these and the local productions that have been selected are added to the list of productions being actively `synchronized`. The [export works](Export-Works) procedure is then be [run](Synchronization-Procedures#scheduling) with this updated list, in order to export the newly synchronized productions to ORCID. 
 
+If the process is successful, import works is [run](Synchronization-Procedures#scheduling) again to update the set of ORCID productions that are still considered new, and the `to synchronize` pane updated. If there are no more works to synchronize, the user is redirected back to the `Productions` page, where the actively `synchronized` works are now flagged.
 ![](screens/01.png)
 
 If the export process fails due to an error on the ORCID service, an error message is presented to the user. Here the service may either implement an automatic retry, or expect the user to explicitly request the synchronization again.
