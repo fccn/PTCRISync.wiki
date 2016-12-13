@@ -9,9 +9,9 @@ The main challenge in the design of this framework stems from fundamental differ
 ### What it needs
 * Access to the ORCID [Member API](https://orcid.org/organizations/integrators/API)
 * The ability to convert research productions from/to the ORCID schema (currently [2.0rc2](https://github.com/ORCID/ORCID-Source/tree/master/orcid-model/src/main/resources/record_2.0_rc2))
-* A persistent local notion of "synchronized production", for productions that are to be actively kept up-to-date
-* The ability to present notifications to the users to indicate newly found productions
-* A fine control on the assignment of external unique identifiers (at least one id, no overlapping ids)
+* A persistent local notion of ["synchronized production"](Architecture), for productions that are to be actively kept up-to-date
+* The ability to present [notifications](Architecture) to the users to indicate newly found productions
+* A fine control on the assignment of [external unique identifiers](CRIS-Requirements#data-model) to local productions
 
 ### What it can do
 * Keep the selected local works up-to-date in the user's ORCID profile ([export works](Procedures#export))
