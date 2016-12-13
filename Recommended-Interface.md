@@ -50,7 +50,7 @@ The list of local works that can be exported presents the local productions that
 The user is able to select multiple works that are to be selected as `synchronized`. Once the `Synchronize` button is pressed, the system should start by converting the notifications provided by the import works procedure, that were selected by the user, into concrete local productions. Then both these and the local productions that have been selected are added to the list of productions being actively `synchronized`. The [export works](Export-Works) procedure is then be [run](Synchronization-Procedures#scheduling) with this updated list, in order to export the newly synchronized productions to ORCID. 
 
 If the process is successful, import works is [run](Synchronization-Procedures#scheduling) again to update the set of ORCID productions that are still considered new, and the `to synchronize` pane updated. If there are no more works to synchronize, the user is redirected back to the `Productions` page, where the actively `synchronized` works are flagged as so.
-![](screens/01.png)
+![](screens/04.png)
 
 If the export process fails due to an error on the ORCID service, an error message is presented to the user. Here the service may either implement an automatic retry, or expect the user to explicitly request the synchronization again.
 
