@@ -46,7 +46,7 @@ The list of local works that can be exported presents the local productions that
 
 Once the "Synchronize" button is clicked, the [export works](Export-Works) procedure should be [run](). If the process is successful, import works is [run]() again, and the "to synchronize" pane updated. If there are no more works to synchronize, the user is redirected back to the "Productions" page, where the actively "synchronized" works are now flagged.
 
-![](screens/02.png)
+![](screens/01.png)
 
 If the export process fails due to an error on the ORCID service, an error message is presented to the user. Here the service may either implement an automatic retry, or expect the user to explicitly request the synchronization again.
 
