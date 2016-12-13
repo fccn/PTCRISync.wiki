@@ -1,3 +1,5 @@
+**[Home](Home)**
+
 **PTCRISync**
 - [Overview](Overview)
 - [Architecture](Architecture)
@@ -7,11 +9,11 @@
 - [Recommended interface](Recommended-Interface)
 
 **API**
-- [Export works](Synchronization-Procedures#export)
-- [Import works](Synchronization-Procedures#import-works)
-- [Import updates](Synchronization-Procedures#import-updates)
-- [Import invalid](Synchronization-Procedures#import-invalid)
-- [Import counter](Synchronization-Procedures#import-counter)
+- [Export works](Export-Works)
+- [Import works](Import-Works)
+- [Import updates](Import-Updates)
+- [Import invalid](Import-Invalid)
+- [Import counter](Import-Counter)
 
 **Technical**
 - [Library](Library)
