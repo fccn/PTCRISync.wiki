@@ -64,7 +64,7 @@ The `Alerts` pane presents to the user every work that cannot be imported/export
 
 The user is not able to directly act on the productions on this pane. Local works must be changed in the `Productions` pane, remote works in the ORCID profile of the user.
 
-Note that these alerts report productions that can not be synchronized due to lack of meta-data quality, and not productions that failed to synchronize when the procedures were run.
+Note that these alerts report productions that can not even be set as actively `synchronized` due to lack of meta-data quality, and not productions that failed to synchronize when the procedures were run.
 
 ### De-synchronization
 
