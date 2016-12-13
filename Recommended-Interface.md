@@ -18,10 +18,8 @@ The latter is expected to present three panes:
 * An "alert" pane, which presents productions that cannot be synchronized due to lack of quality
 * A "synchronized" pane, presenting information about productions that are already synchronized
 
-
-This synchronization menu must be disable until the profile is connected with the ORCID iD of the user.
+The figure below presents the "Synchronization" page, with a single production. The synchronization menu (top left) must be disabled until the profile is connected with the ORCID iD of the user.
 ![](screens/01.png)
 
 The front end must implement a mechanism to obtain the _access token_ for a particular user, which requires a _landing page_ to retrieve the _authorization code_ to request the token to ORCID. The PTCRISync library provides methods to support this process.
-
 ![](screens/02.png)
