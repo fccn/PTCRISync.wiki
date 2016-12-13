@@ -22,7 +22,7 @@ Additionally, settings to manage the connection with the ORCID iD of the user sh
 
 ### Connecting with ORCID
 
-The figure below presents the "Synchronization" page, with a single production. The synchronization menu (top right) must be disabled until the profile is connected with the ORCID iD of the user.
+The `Production` page presents the productions that currently exist in the local service. The synchronization menu (top right) must be disabled until the profile is connected with the ORCID iD of the user. Once productions are selected as `synchronized`, they will be flagged here as well. 
 ![](screens/01.png)
 
 The user should be able to connect/disconnect the profile with an ORCID iD.
