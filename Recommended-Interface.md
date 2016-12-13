@@ -30,3 +30,7 @@ The front end must implement a mechanism to obtain the _access token_ for a part
 ![](screens/02.png)
 
 ### Synchronizing
+
+Once the profile is connected to an ORCID iD, the "Synchronization" menu is enabled. Moreover, it also presents a notification on the number of possible productions to be synchronized. This implements the [import counter](Import-Counter) procedure.
+
+![](screens/04.png)
