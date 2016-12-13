@@ -11,9 +11,9 @@ The main functionality of PTCRISync is to synchronized user profiles of interest
 
 To encapsulate the communication with ORCID, PTCRISync relies on an third-party [ORCID client]().
 
-<div style="text-align:center">
+<p align="center">
 <img src="screens/arch.png" width="350">
-</div>
+</p>
 
 PTCRISync is a stateless library of [synchronization procedures](Procedures) that connects with both the ORCID and the CRIS services. To facilitate integration, communication with PTCRISync is always performed according to the [ORCID data model](ORCID-Overview). The user manages the behavior of the PTCRISync library through the CRIS interface, that should support certain [functionalities](Interface) in order to be compatible with PTCRISync. The CRIS backend itself should support the [paradigm](CRIS-Requirements) over which PTCRISync is build.
 
