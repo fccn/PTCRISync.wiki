@@ -9,9 +9,8 @@ A front-end for the PTCRISync synchronization must match the functionalities of 
 
 ## Recommended interface
 
-The interface recommended by PTCRISync regards two main pages accessible to the user:
-* A "Productions" page, where the local CRIS productions are presents, as well as their synchronization status
-* A "Synchronization" page, to handle the synchronization of the profile with ORCID
+The interface recommended by PTCRISync proposes two main pages accessible to the user:
+* A `Productions` page, where the local productions are presented, as well as whether they are being actively `synchronized` * A `Synchronization` page, where the user can manage the synchronization of the profile with ORCID
 
 The latter is expected to present three panes:
 * A "to synchronize" pane, that presents productions that can be potentially synchronized
