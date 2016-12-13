@@ -31,8 +31,8 @@ PTCRISync should be used by CRIS service managers and developers who wish to use
 * The [architecture](Architecture) of PTCRISync
 * An overview of relevant [ORCID](ORCID-Overview) concepts and [requirements](CRIS-Requirements) for adopting CRIS services
 * The actual [synchronization procedures](Procedures)
-* [Scenarios](Scenarios) that can be used both to clarify the synchronization procedures with all stakeholders, and to be used as test cases to verify the conformity of the implementation.
 * A [suggested interface](Interface) to deploy the synchronization procedures
+* [Scenarios](Scenarios) that can be used both to clarify the synchronization procedures with all stakeholders, and to be used as test cases to verify the conformity of the implementation.
 
 ### Further reading
 * Technical [documentation](http://haslab.github.io/PTCRISync/)
