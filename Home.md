@@ -8,8 +8,8 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [Architecture](Architecture)
 - [ORCID service](ORCID-Overview)
 - [CRIS Requirements](CRIS-Requirements)
-- [Synchronization procedures](Synchronization-Procedures)
-- [Recommended interface](Recommended-Interface)
+- [Synchronization procedures](Procedures)
+- [Recommended interface](Interface)
 
 ### API Documentation
 - [Export works](Export-Works)
@@ -26,9 +26,15 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [License](https://github.com/haslab/PTCRISync/blob/master/LICENSE)
 - [Release notes](https://github.com/haslab/PTCRISync/blob/master/NOTES.md)
 - [FAQ](FAQ)
+- Usage [scenarios](Scenarios) 
+- [Published description](https://f1000research.com/articles/4-181/)
+- Formal consistency model ([v0.5](ptcris_v05.als))
+- Technical report (superseded by this wiki, [v0.5](report_v05.pdf))
+
 
 ### About
 - [Certified implementations](Implementations)
 - [Team](Team)
+- Development [methodology](Methodology)
 - [Contacts](Contacts)
 - [Media](https://ptcris.pt/category/noticias/)
