@@ -31,7 +31,7 @@ The front end must implement a mechanism to obtain the _access token_ for a part
 
 ### Synchronizing
 
-Once the profile is connected to an ORCID iD, the "Synchronization" menu is enabled. Moreover, it also presents a notification on the number of possible productions to be synchronized. This implements the [import counter](Import-Counter) procedure. This should be run when the "Productions" page is loaded.
+Once the profile is connected to an ORCID iD, the "Synchronization" menu is enabled. Moreover, it also presents a notification on the number of possible productions to be synchronized. This implements the [import counter](Import-Counter) procedure. This should be [run]() when the "Productions" page is loaded. The procedure requires the ORCID iD of the user, the complete set of local works, and a progress handler that reports the progress of the process.
 ![](screens/05.png)
 
 The "Synchronization" page should focus on the "to synchronize" pane on loading. Here should be shown:
@@ -40,4 +40,18 @@ The "Synchronization" page should focus on the "to synchronize" pane on loading.
 These should be clearly distinguished in the pane.
 ![](screens/06.png)
 
-The list of works that can be imported into the local profile is retrieved by the [import works](Import-Works) procedure. The list of local works that can be exported presents the local productions that are not being actively "synchronized", i.e., the productions are passed on to the [export works](Export-Works) procedure. The "to synchronize" pane presents a counter, that counts the works to be imported and exported (this differs from the import counter at the "Synchronization" page, that considers only works to be imported). The quick access to support is also recommended (top right here).
+The list of works that can be imported into the local profile is retrieved by the [import works](Import-Works) procedure, which should be [run]() when the page is loaded. The procedure requires the ORCID iD of the user, the complete set of local works, and a progress handler that reports the progress of the process.
+
+The list of local works that can be exported presents the local productions that are not being actively "synchronized", i.e., the productions are passed on to the [export works](Export-Works) procedure. The "to synchronize" pane presents a counter, that counts the works to be imported and exported (this differs from the import counter at the "Synchronization" page, that considers only works to be imported). The quick access to support is also recommended (top right here).
+
+Once the "Synchronize" button is clicked, the [export works](Export-Works) procedure should be [run](). If the process is successful, import works is [run]() again, and the "to synchronize" pane updated. If there are no more works to synchronize, the user is redirected back to the "Productions" page, where the actively "synchronized" works are now flagged.
+
+![](screens/02.png)
+
+If the export process fails due to an error on the ORCID service, an error message is presented to the user. Here the service may either implement an automatic retry, or expect the user to explicitly request the synchronization again.
+
+![](screens/07.png)
+
+### Alerts
+
+### De-synchronization
