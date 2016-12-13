@@ -18,6 +18,8 @@ The latter is expected to present three panes:
 * An "alert" pane, which presents productions that cannot be synchronized due to lack of quality
 * A "synchronized" pane, presenting information about productions that are already synchronized
 
+Below a reference implementation is presented.
+
 ### Connecting with ORCID
 
 The figure below presents the "Synchronization" page, with a single production. The synchronization menu (top right) must be disabled until the profile is connected with the ORCID iD of the user.
