@@ -28,8 +28,8 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [FAQ](FAQ)
 - Usage [scenarios](Scenarios) 
 - [Published description](https://f1000research.com/articles/4-181/)
-- Formal consistency model ([v0.5](ptcris_v05.als))
-- Technical report (superseded by this wiki, [v0.5](report_v05.pdf))
+- Formal consistency model ([v0.4.3](ptcris_v0_4_3.als))
+- Technical report (superseded by this wiki, [v0.4.3](report_v0_4_3.pdf))
 
 
 ### About
