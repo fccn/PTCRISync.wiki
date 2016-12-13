@@ -18,6 +18,7 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [Import invalid](Import-Invalid)
 - [Import counter](Import-Counter)
 
+
 ### Technical Details
 - [PTCRISync as a library](Library)
 - [PTCRISync as a service](Service)
@@ -26,14 +27,13 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [License](https://github.com/haslab/PTCRISync/blob/master/LICENSE)
 - [Release notes](https://github.com/haslab/PTCRISync/blob/master/NOTES.md)
 - [FAQ](FAQ)
-- Usage [scenarios](Scenarios) 
+- [Scenarios](Scenarios) 
 - [Published description](https://f1000research.com/articles/4-181/)
-- Formal consistency model ([v0.4.3](tech/ptcris_v0_4_3.als))
-- Technical report (superseded by this wiki, [v0.4.3](tech/report_v0_4_3.pdf))
-
+- [Formal model](tech/ptcris_v0_4_3.als)
+- [Techn report](tech/report_v0_4_3.pdf)
 
 ### About
-- [Certified implementations](Implementations)
+- [Implementations](Implementations)
 - [Team](Team)
 - Development [methodology](Methodology)
 - [Contacts](Contacts)
