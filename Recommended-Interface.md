@@ -56,4 +56,12 @@ If the export process fails due to an error on the ORCID service, an error messa
 
 ### Alerts
 
+The `Alerts` pane presents to the user every work that cannot be imported/exported due to failing the [minimal quality]() test. Alerts on the ORCID side are detected with the [import invalid](Import-Invalid) works procedure; those on the local side are implement the rules enforced by the local service. The import procedure should be run when the pane is loaded, and requires the ORCID iD of the user, the complete set of local works, and a progress handler that reports the progress of the process. The page should also detail which meta-data fields cause the invalidity of the production.
+
+![](screens/08.png)
+
+The user is not able to directly act on the productions on this pane. Local works must be changed in the `Productions` pane, remote works in the ORCID profile of the user.
+
+Note that these alerts report productions that can not be synchronized due to lack of meta-data quality, and not productions that failed to synchronize when the procedures were run.
+
 ### De-synchronization
