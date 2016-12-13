@@ -18,7 +18,7 @@ The latter is expected to present three distinct panes:
 * An `alerts` pane, that presents productions that cannot be set `synchronized` due to lack of quality
 * A `synchronized` pane, that presents productions that are already `synchronized` and allows their de-selection
 
-Additionally, settings to manage the connection with the ORCID iD of the user should also be provided. Below, a reference implementation of a front-end interface for the PTCRISync framework is presented. Details regarding the scheduling of the synchronization procedures can be seen [here]().
+Additionally, settings to manage the connection with the ORCID iD of the user should also be provided. Below, a reference implementation of a front-end interface for the PTCRISync framework is presented. Details regarding the scheduling of the synchronization procedures can be seen [here](Synchronization-Procedures#scheduling).
 
 ### Connecting with ORCID
 
