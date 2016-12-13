@@ -1,11 +1,12 @@
 User Interface
 ============
 
-The PTCRISync framework recommends an interface that matches the functionalities of the underlying synchronization procedures. The main characteristics are:
+A front-end for the PTCRISync synchronization must match the functionalities of the underlying [synchronization procedures](Synchronization-Procedures). The main features that must be provided are:
 
 * The ability to connect/disconnect a user profile with an ORCID iD
-* The ability to persistently set a production as  "synchronized"
-* The ability to present notifications to the user
+* The ability to persistently set a production as being actively synchronized
+* The ability to present notifications to the user regarding works to be imported/exported
+* The ability to act on those notifications, selecting productions to be synchronized/de-synchronized
 
 ## Recommended interface
 
