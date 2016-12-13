@@ -28,7 +28,7 @@ The `Production` page presents the productions that currently exist in the local
 The user must be able to connect/disconnect the profile with an ORCID iD. Moreover, it should be possible to completely disable the synchronization procedures, even if an ORCID iD has been provided.
 ![](screens/02.png)
 
-The front end must implement a mechanism to obtain the _access token_ for a particular user, which requires a _landing page_ to retrieve the _authorization code_ to request the token to ORCID. For details on how the "dance" is performed [here](ORCID-Overview#orcid-member-api). The PTCRISync library [provides methods]() to support this process.
+The front end must implement a mechanism to obtain the _access token_ for a particular user, which requires a _landing page_ to retrieve the _authorization code_ to request the token to ORCID. For details on how the "dance" is performed [here](ORCID-Overview#orcid-member-api). The PTCRISync library [provides methods](Architecture) to support this process.
 ![](screens/03.png)
 
 ### Background synchronization
@@ -40,7 +40,7 @@ Once the profile is connected to an ORCID iD, the `Synchronization` menu is enab
 
 This background process involves calling the [export works](Export-Works) procedure, in order to guarantee that the ORCID profile is up-to-date, and the [import updates](Import-Updates) procedure, to guarantee that local productions are also up-to-date with ORCID meta-data. These procedure require information to connect to the ORCID profile of the user, the set of local works that are being actively `synchronized`, and a progress handler that reports the progress of the process. The export procedure cannot be run in [force](Export-Works) mode since updates to the productions' meta-date may have occurred. This also assumes that meta-data updates to works that are not being actively `synchronized` are disregarded, and that updates to those that are are automatically applied.
 
-A notification with the number of novel productions detected in ORCID is also presented. The value results from adding the result of the [import counter](Import-Counter) procedure with the number of local productions that are not yet synchronized with ORCID (more on this [below]()). The import counter should be [run](Synchronization-Procedures#scheduling) when the `Productions` page is loaded, and requires information to connect to the ORCID profile of the user, the _complete_ set of local works, and a progress handler that reports the progress of the process.
+A notification with the number of novel productions detected in ORCID is also presented. The value results from adding the result of the [import counter](Import-Counter) procedure with the number of local productions that are not yet synchronized with ORCID (more on this [below](Interface#synchronizing-productions)). The import counter should be [run](Synchronization-Procedures#scheduling) when the `Productions` page is loaded, and requires information to connect to the ORCID profile of the user, the _complete_ set of local works, and a progress handler that reports the progress of the process.
 ![](screens/05.png)
 
 ### Synchronizing productions
@@ -56,7 +56,7 @@ The list of works that can be imported into the local profile is retrieved by th
 
 The list of local works that can be exported presents the local productions that are not being actively `synchronized`, i.e., the productions are not being kept up-to-date in the ORCID profile. The `to synchronize` pane presents a counter, that presents the same value as the one on the `Productions` page. Quick access to support is also recommended (top right here).
 
-The user is able to select multiple works that are to be selected as `synchronized`. Once the `Synchronize` button is pressed, the system should start by converting the notifications provided by the import works procedure, that were selected by the user, into concrete local productions. Then both these and the local productions that have been selected are added to the list of productions being actively `synchronized`. The [export works](Export-Works) procedure is then be [run](Synchronization-Procedures#scheduling) with this updated list, in order to export the newly synchronized productions to ORCID. This procedure requires information to connect with the user's ORCID profile, the list of local works that are actively `synchronized`, and a progress handler that reports the progress of the process. Since the profiles are assumed to be consistent at this point (i.e., the export procedure had been previously run), this update will, in principle, simply create new productions in the ORCID profile, thus the export procedure can be run in [forced](Export-Works) mode and disregard local updates to meta-data.
+The user is able to select multiple works that are to be selected as `synchronized`. Once the `Synchronize` button is pressed, the system should start by converting the notifications provided by the import works procedure, that were selected by the user, into concrete local productions. Then both these and the local productions that have been selected are added to the list of productions being actively `synchronized`. The [export works](Export-Works) procedure is then be [run](Synchronization-Procedures#scheduling) with this updated list, in order to export the newly synchronized productions to ORCID. This procedure requires information to connect with the user's ORCID profile, the list of local works that are actively `synchronized`, and a progress handler that reports the progress of the process.
 
 If the process is successful, import works is [run](Synchronization-Procedures#scheduling) again to update the set of ORCID productions that are still considered new, and the `to synchronize` pane updated. If there are no more works to synchronize, the user is redirected back to the `Productions` page, where the actively `synchronized` works are flagged as so.
 ![](screens/04.png)
@@ -79,7 +79,7 @@ Note that these alerts report productions that can not even be set as actively `
 
 The `Synchronized` pane presents the status of the productions being actively `synchronized`, and allows the user to disable this process for particular productions. A timestamp with the last time each production was synchronized (i.e., the procedures were run successfully over the production) is also presented.
 
-The user is able to select multiple productions whose synchronization is to be disabled. Once the `Update` button is pressed, the behavior of the systems is the same as the `Synchronize` button on the `Synchronization` pane. Likewise, the export procedure can be run in [forced](Export-Works) mode since only deletions are expected to occur.
+The user is able to select multiple productions whose synchronization is to be disabled. Once the `Update` button is pressed, the behavior of the systems is the same as the `Synchronize` button on the `Synchronization` pane. 
 
 ![](screens/09.png)
 
