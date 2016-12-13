@@ -27,7 +27,7 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [Release notes](https://github.com/haslab/PTCRISync/blob/master/NOTES.md)
 - [FAQ](FAQ)
 - Usage [scenarios](Scenarios) 
-- [Published description](https://f1000research.com/articles/4-181/) of PTCRIS
+- [Published description](https://f1000research.com/articles/4-181/)
 - Development [methodology](Methodology)
 - Formal consistency model ([v0.5](ptcris_v05.als))
 - Technical report (superseded by this wiki, [v0.5](report_v05.pdf))
