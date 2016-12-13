@@ -6,7 +6,7 @@ A front-end for the PTCRISync synchronization must match the functionalities of 
 * The ability to connect/disconnect a user profile with an ORCID iD
 * The ability to persistently set a production as being actively synchronized
 * The ability to present notifications to the user regarding works to be imported/exported
-* The ability to act on those notifications, selecting productions to be synchronized/de-synchronized
+* The ability to act on the notifications, synchronizing/de-synchronizing productions
 
 ## Recommended interface
 
