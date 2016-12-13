@@ -29,6 +29,7 @@ PTCRISync should be used by CRIS service managers and developers who wish to use
 
 ### Where to start
 * The [architecture](Architecture) of PTCRISync
+* An overview of relevant [ORCID](ORCID-Overview) concepts and [requirements](CRIS-Requirements) for adopting CRIS services
 * The actual [synchronization procedures](Procedures)
 * Scenarios that can be used both to clarify the synchronization procedures with all stakeholders, and to be used as test cases to verify the conformity of the implementation.
 * Technical details
