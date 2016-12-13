@@ -20,7 +20,7 @@ The latter is expected to present three panes:
 
 ### Connecting with ORCID
 
-The figure below presents the "Synchronization" page, with a single production. The synchronization menu (top left) must be disabled until the profile is connected with the ORCID iD of the user.
+The figure below presents the "Synchronization" page, with a single production. The synchronization menu (top right) must be disabled until the profile is connected with the ORCID iD of the user.
 ![](screens/01.png)
 
 The user should be able to connect/disconnect the profile with an ORCID iD.
@@ -39,3 +39,5 @@ The "Synchronization" page should focus on the "to synchronize" pane on loading.
 * Local works that could be exported into the ORCID profile
 These should be clearly distinguished in the pane.
 ![](screens/06.png)
+
+The list of works that can be imported into the local profile is retrieved by the [import works](Import-Works) procedure. The list of local works that can be exported presents the local productions that are not being actively "synchronized", i.e., the productions are passed on to the [export works](Export-Works) procedure. The "to synchronize" pane presents a counter, that counts the works to be imported and exported (this differs from the import counter at the "Synchronization" page, that considers only works to be imported). The quick access to support is also recommended (top right here).
