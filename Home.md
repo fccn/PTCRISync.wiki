@@ -9,7 +9,7 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [ORCID service](ORCID-Overview)
 - [CRIS Requirements](CRIS-Requirements)
 - [Synchronization procedures](Synchronization-Procedures)
-- [Recommended Interface](Recommended-Interface)
+- [Recommended interface](Recommended-Interface)
 
 ### API Documentation
 - [Export works](Export-Works)
