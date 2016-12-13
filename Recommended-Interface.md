@@ -16,7 +16,7 @@ The interface recommended by PTCRISync proposes two main pages accessible to the
 The latter is expected to present three distinct panes:
 * A `to synchronize` pane, that presents productions that can be `synchronized` but have not yet been selected
 * An `alerts` pane, that presents productions that cannot be set `synchronized` due to lack of quality
-* A `synchronized` pane, that presents productions that are already `synchronized` and allows their de-selection
+* A `synchronized` pane, that presents productions that are already `synchronized` and disable them
 
 Additionally, settings to manage the connection with the ORCID iD of the user should also be provided. Below, a reference implementation of a front-end interface for the PTCRISync framework is presented. Details regarding the scheduling of the synchronization procedures can be seen [here](Synchronization-Procedures#scheduling).
 
@@ -31,12 +31,19 @@ The user must be able to connect/disconnect the profile with an ORCID iD. Moreov
 The front end must implement a mechanism to obtain the _access token_ for a particular user, which requires a _landing page_ to retrieve the _authorization code_ to request the token to ORCID. For details on how the "dance" is performed [here](ORCID-Overview#orcid-member-api). The PTCRISync library [provides methods]() to support this process.
 ![](screens/03.png)
 
-### Synchronizing
+### Background synchronization
 
-Once the profile is connected to an ORCID iD, the `Synchronization` menu is enabled. From this point on, the [export works](Export-Works) procedure should be [run](Synchronization-Procedures#scheduling) whenever the user logs in or a local production is updated, in order to guarantee that the ORCID profile is up-to-date, particularly when the user is managing the synchronization of productions. The procedure requires information to connect to the ORCID profile of the user, the set of local works that are being actively `synchronized`, and a progress handler that reports the progress of the process. The procedure cannot be run in [force](Export-Works) mode since updates to the productions' meta-date may have occurred.
+Once the profile is connected to an ORCID iD, the `Synchronization` menu is enabled. From this point on, the system must in [background](Synchronization-Procedures#scheduling) call the synchronization procedures and keep the two profiles consistent, given the set of local productions being actively `synchronized` (initially empty). This should occur at least when the user logs in the system and when the productions are updated by the user, and  before opening the `Synchronization` menu. In fact, the `Synchronization` menu is disabled when the synchronization is being processed in the background.
+
+![](screens/10.png)
+
+
+This background process involves calling the [export works](Export-Works) procedure, in order to guarantee that the ORCID profile is up-to-date, and the [import updates](Import-Updates) procedure, to guarantee that local productions are also up-to-date with ORCID meta-data. These procedure require information to connect to the ORCID profile of the user, the set of local works that are being actively `synchronized`, and a progress handler that reports the progress of the process. The export procedure cannot be run in [force](Export-Works) mode since updates to the productions' meta-date may have occurred. This also assumes that meta-data updates to works that are not being actively `synchronized` are disregarded, and that updates to those that are are automatically applied.
 
 A notification with the number of novel productions detected in ORCID is also presented. The value results from adding the result of the [import counter](Import-Counter) procedure with the number of local productions that are not yet synchronized with ORCID (more on this [below]()). The import counter should be [run](Synchronization-Procedures#scheduling) when the `Productions` page is loaded, and requires information to connect to the ORCID profile of the user, the _complete_ set of local works, and a progress handler that reports the progress of the process.
 ![](screens/05.png)
+
+### Synchronizing productions
 
 The `Synchronization` page should focus on the `to synchronize` pane on loading. Here should be listed:
 * ORCID works that could be imported into the local profile
