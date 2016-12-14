@@ -45,7 +45,11 @@ To pass the quality criteria, a work must have:
 ## Scheduling
 (_wip_)
 
-Each service is free to choose when to run the synchronization procedures, as long as inconsistencies in the profiles are eventually resolved within a reasonable delay. One possible choice would be to run them periodically in the specified order (export, then import) in batch mode, thus avoiding possible delays that can negatively affect the user interface. Premium ORCID members could also trigger the synchronization based on [Webhooks Change Notifications](https://members.orcid.org/api/tutorial-webhooks) from ORCID, by registering to be notified when a user profile changes. 
+Each service is free to choose when to run the synchronization procedures, as long as inconsistencies in the profiles are eventually resolved within a reasonable delay. The export procedures should also be [executed prior](Procedures#sync) to the import procedures, in order to guarantee the consistency of the import results.
+
+In general, the import works (and import invalids) needs only be run when the user is managing the list of synchronized works, since these notifications are volatile and need not be persisted. The lighter import counter should be run otherwise.
+
+One possible choice would be to run them periodically in the specified order (export, then import) in batch mode, thus avoiding possible delays that can negatively affect the user interface. Premium ORCID members could also trigger the synchronization based on [Webhooks Change Notifications](https://members.orcid.org/api/tutorial-webhooks) from ORCID, by registering to be notified when a user profile changes. 
 
 Another sensible choice would be to run the import procedures at the begin of a user session and the export procedure at the end. This ensures that the visible parts of the profiles are consistent when the user is logged out, but that whenever he logs in again the correct notifications are shown. We believe that invoking the synchronization procedures every time the user performs an edit within a session may be counterproductive, as new notifications might keep popping-in and confuse the user. Similarly to distributed systems, the goal of the synchronization framework is to ensure eventual consistency and not necessarily real-time strong consistency among all services.
 
