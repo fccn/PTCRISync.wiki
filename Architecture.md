@@ -9,7 +9,7 @@ The main functionality of PTCRISync is to synchronized user profiles of interest
 * A CRIS interface implementing PTCRISync (see a recommended [interface](Interface))
 * The user, which acts directly on both the CRIS and ORCID profiles, and grants privileges to PTCRISync
 
-To encapsulate the communication with ORCID, PTCRISync relies on an third-party [ORCID client]().
+To encapsulate the communication with ORCID, PTCRISync relies on an third-party [ORCID client](?).
 
 <p align="center">
 <img src="screens/arch.png" width="350">
