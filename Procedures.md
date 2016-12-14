@@ -50,8 +50,10 @@ Each service is free to choose when to run the synchronization procedures, as lo
 Another sensible choice would be to run the import procedures at the begin of a user session and the export procedure at the end. This ensures that the visible parts of the profiles are consistent when the user is logged out, but that whenever he logs in again the correct notifications are shown. We believe that invoking the synchronization procedures every time the user performs an edit within a session may be counterproductive, as new notifications might keep popping-in and confuse the user. Similarly to distributed systems, the goal of the synchronization framework is to ensure eventual consistency and not necessarily real-time strong consistency among all services.
 
 The scheduling employed in the [reference implementation](Interface) is the following:
-- The import works procedure is run whenever the user opens the synchronization page or updates the list of works being synchronized. The notification provided by import works are volatile, and need only be generated when the user is inspecting the synchronization pane. (The import counter can be run before since it is used to warn the user in its homepage.)
-
+- The import works procedure is run whenever the user opens the synchronization page or updates the list of works being synchronized. The notification provided by import works are volatile, and need only be generated when the user is inspecting the synchronization pane. The same applies to the import invalids procedure. (The import counter can be run before since it is used to warn the user in its homepage.)
+- The import updates procedure is run in background in a periodic basis. This procedure does not require input from the user, and simply harvests meta-data from the ORCID profile and automatically updates the local productions.
+- The export works must be run before any of the import procedures is run in order for them to produce consistent results. 
+Thus, the procedure is run in background periodically (prior to the import updates) and whenever the synchronization menu is accessed/updates (prior to the import works/invalids).
 
 ## Correctness
 (_wip_)
