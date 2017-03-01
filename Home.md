@@ -1,1 +1,40 @@
-Welcome to the PTCRISync wiki!
+![Logo](https://gitlab.fccn.pt/uploads/group/avatar/27/Logo_PTCRIS.png)
+
+## Welcome to the PTCRISync wiki!
+This wiki is designed to provide documentation regarding the PTCRISync framework.
+
+### The Framework
+- [Overview](Overview)
+- [Architecture](Architecture)
+- [ORCID service](ORCID-Overview)
+- [CRIS Requirements](CRIS-Requirements)
+- [Synchronization procedures](Procedures)
+- [Recommended interface](Interface)
+
+### API Documentation
+- [Export works](Export-Works)
+- [Import works](Import-Works)
+- [Import updates](Import-Updates)
+- [Import invalid](Import-Invalid)
+- [Import counter](Import-Counter)
+
+
+### Technical Details
+- [PTCRISync as a library](Library)
+- [PTCRISync as a service](Service)
+- [Source code](https://github.com/haslab/PTCRISync)
+- [Technical documentation](http://haslab.github.io/PTCRISync/)
+- [License](https://github.com/haslab/PTCRISync/blob/master/LICENSE)
+- [Release notes](https://github.com/haslab/PTCRISync/blob/master/NOTES.md)
+- [FAQ](FAQ)
+- Usage [scenarios](Scenarios)
+- [Published description](https://f1000research.com/articles/4-181/)
+- Formal consistency model ([v0.4.3](tech/ptcris_v0_4_3.als))
+- Technical report (superseded by this wiki, [v0.4.3](tech/report_v0_4_3.pdf))
+
+### About
+- [Certified implementations](Implementations)
+- [Team](Team)
+- Development [methodology](Methodology)
+- [Contacts](Contacts)
+- [Media](https://ptcris.pt/category/noticias/)
