@@ -3,7 +3,7 @@ import counter
 
 ([_javadoc_](http://fccn.github.io/PTCRISync/pt/ptcris/PTCRISync.html#importCounter-pt.ptcris.ORCIDClient-java.util.List-pt.ptcris.handlers.ProgressHandler-))
 
-Counts new valid works in an ORCID profile given a set of known local CRIS productions, following the criteria of the [import works](#import-works) procedure.
+Counts new valid works in an ORCID profile given a set of known local CRIS productions, following the criteria of the [import works](https://github.com/fccn/PTCRISync/wiki/Import-Works) procedure.
 
 ### Requires
 
