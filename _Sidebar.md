@@ -6,7 +6,7 @@
 - [ORCID Service](ORCID-Overview)
 - [CRIS Requirements](CRIS-Requirements)
 - [Synchronization procedures](Procedures)
-- [Recommended interface](Interface)
+- [Implementation guidelines](Interface)
 
 **API**
 - [Export works](Export-Works)
