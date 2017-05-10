@@ -1,7 +1,7 @@
 export 
 ============
 
-([_javadoc_](http://haslab.github.io/PTCRISync/pt/ptcris/PTCRISync.html#export-pt.ptcris.ORCIDClient-java.util.List-pt.ptcris.handlers.ProgressHandler-))
+([_javadoc_](http://fccn.github.io/PTCRISync/pt/ptcris/PTCRISync.html#export-pt.ptcris.ORCIDClient-java.util.List-pt.ptcris.handlers.ProgressHandler-))
 
 Exports a list of local CRIS productions to an ORCID profile. This procedure essentially manages the works in the ORCID profile that are sourced by the CRIS.
 
@@ -21,7 +21,7 @@ The update stage is two-phased in order to avoid potential conflicts: the first 
 
 ### Ensures
 
-* The procedure reports the status for each of the input local productions, identifying them by the provided local put-code, including the ORCID error if the process failed. These are defined [here](http://haslab.github.io/PTCRISync/pt/ptcris/PTCRISyncResult.html).
+* The procedure reports the status for each of the input local productions, identifying them by the provided local put-code, including the ORCID error if the process failed. These are defined [here](http://fccn.github.io/PTCRISync/pt/ptcris/PTCRISyncResult.html).
 
 * If every work is exported successfully, the procedure guarantees that the set of works in the ORCID profile sourced by the CRIS is exactly that which was passed to the procedure.
 

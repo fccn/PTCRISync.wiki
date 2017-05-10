@@ -1,8 +1,10 @@
-* ![FCCN](icons/fccn.ico) PTCRIS is a program from the [FCT|FCCN](https://www.fccn.pt).
-* ![HASLab](icons/haslab.ico) [HASLab](https://haslab.uminho.pt) has been commissioned to formalize and aid in the development of PTCRISync.
-* Various national CRIS services have been involved in the development of PTCRISync:
-  - ![ISCTE-IUL](icons/iscteiul.ico) [Ciência ISCTE-IUL](https://ciencia.iscte-iul.pt)
-  - ![Ciência Vitae](icons/cienciavitae.png) [DeGóis](http://www.degois.pt) / [Ciência Vitae](https://degois3-db-clone.degois.pt/)
-  - ![RCAAP](icons/rcaap.ico) [RCAAP](https://www.rcaap.pt/)
-  - ![RDPC](icons/uevora.ico) [RDPC da UÉvora](http://dspace.uevora.pt/rdpc/)
- 
+| ![Alcino Cunha](icons/haslab.ico) | ![António Lopes](team/alopes.jpg) | ![Bruno Monteiro](icons/fccn.ico) | ![João Moreira](team/jmoreira.jpg) |
+| :--------------------: | :--------------------: | :------------------------: | :---------------------: |
+| **Alcino Cunha**       | **António Lopes**      | **Bruno Monteiro**         | **João Mendes Moreira** |
+| Library design         | Integrator & Developer | UX Designer                | Project Leader          |
+| [0000-0002-2714-8027](http://orcid.org/0000-0002-2714-8027) | [0000-0003-3045-0304](https://orcid.org/0000-0003-3045-0304) | | [0000-0002-9081-2728](http://orcid.org/0000-0002-9081-2728) |
+| ![Luís Pedro](icons/cienciavitae.png) | ![Nelson Madeira](icons/uevora.ico) | ![Nuno Macedo](team/nmacedo.png) | ![Paulo Graça](icons/fccn.ico) |
+| **Luís Pedro**         | **Nelson Madeira**     | **Nuno Macedo**            | **Paulo Graça**         |
+| Integrator & Developer | Integrator & Developer | Library design & Developer | Developer               |
+| [0000-0002-3936-6531](http://orcid.org/0000-0002-3936-6531) | [0000-0002-4575-4354](http://orcid.org/0000-0002-4575-4354) | [0000-0002-4817-948X](http://orcid.org/0000-0002-4817-948X) | [0000-0002-3503-4812](http://orcid.org/0000-0002-3503-4812) |
+
