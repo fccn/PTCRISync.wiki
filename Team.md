@@ -1,4 +1,4 @@
-| ![Alcino Cunha](icons/haslab.ico) | ![António Lopes](icons/iscteiul.ico) | ![Bruno Monteiro](icons/fccn.ico) | ![João Moreira](icons/fccn.ico) |
+| ![Alcino Cunha](icons/haslab.ico) | ![António Lopes](team/alopes.jpg) | ![Bruno Monteiro](icons/fccn.ico) | ![João Moreira](team/jmoreira.jpg) |
 | :--------------------: | :--------------------: | :------------------------: | :---------------------: |
 | **Alcino Cunha**       | **António Lopes**      | **Bruno Monteiro**         | **João Mendes Moreira** |
 | Library design         | Integrator & Developer | UX Designer                | Project Leader          |
