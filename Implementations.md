@@ -3,7 +3,7 @@ Certified Implementations
 
 ## Under development
 
-* ![Ciência Vitae](icons/cienciavitae.png) [Plataforma Ciência Vitae]()
+* ![Ciência Vitae](icons/cienciavitae.png) [Plataforma Ciência Vitae](www.degois.pt)
 
 * ![ISCTE-IUL](icons/iscteiul.ico) [Portal de Ciência ISCTE-IUL](https://ciencia.iscte-iul.pt/)
 

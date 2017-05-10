@@ -15,15 +15,22 @@
 - [Import invalid](Import-Invalid)
 - [Import counter](Import-Counter)
 
-**Technical**
-- [Library](Library)
-- [Service](Service)
+**Technical Details**
+- [PTCRISync as a library](Library)
+- [PTCRISync as a service](Service)
 - [Source code](https://github.com/haslab/PTCRISync)
+- [Technical documentation](http://haslab.github.io/PTCRISync/)
 - [License](https://github.com/haslab/PTCRISync/blob/master/LICENSE)
-- [Release notes](https://github.com/haslab/PTCRISync/blob/master/README.md)
+- [Release notes](https://github.com/haslab/PTCRISync/blob/master/NOTES.md)
 - [FAQ](FAQ)
+- [Scenarios](Scenarios) 
+- [Published description](https://f1000research.com/articles/4-181/)
+- [Formal model](tech/ptcris_v0_4_3.als)
+- [Tech report](tech/report_v0_4_3.pdf)
 
 **About**
+- [Implementations](Implementations)
 - [Team](Team)
-- [Community](Community)
+- [Methodology](Methodology)
+- [Contacts](Contacts)
 - [Media](https://ptcris.pt/category/noticias/)
