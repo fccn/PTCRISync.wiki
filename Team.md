@@ -1,4 +1,4 @@
-| ![Alcino Cunha](team/acunha.jpeg) | <img src="team/alopes.jpg" align="center" width="128px" alt="António Lopes"> | ![Bruno Monteiro](icons/fccn.ico) | <img src="team/jmoreira.jpg" align="center" width="128px" alt="João Moreira"> |
+| <img src="team/acunha.png" align="center" width="128px" alt="Alcino Cunha"> | <img src="team/alopes.jpg" align="center" width="128px" alt="António Lopes"> | ![Bruno Monteiro](icons/fccn.ico) | <img src="team/jmoreira.jpg" align="center" width="128px" alt="João Moreira"> |
 | :--------------------: | :--------------------: | :------------------------: | :---------------------: |
 | **Alcino Cunha**       | **António Lopes**      | **Bruno Monteiro**         | **João Mendes Moreira** |
 | Library design         | Integrator & Developer | UX Designer                | Project Leader          |
