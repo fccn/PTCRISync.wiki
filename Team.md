@@ -1,4 +1,4 @@
-| <img src="team/acunha.jpeg" align="center" width="128px" alt="Alcino Cunha"> | <img src="team/alopes.jpg" align="center" width="128px" alt="António Lopes"> | <img src="team/bmonteiro.jpg" align="center" width="128px" alt="Bruno Monteiro"> | <img src="team/jmoreira.jpg" align="center" width="128px" alt="João Moreira"> |
+| <img src="team/acunha.jpeg" align="center" width="128px" alt="Alcino Cunha"> | <img src="team/alopes.jpg" align="center" width="128px" alt="António Lopes"> | <img src="team/bmonteiro.png" align="center" width="128px" alt="Bruno Monteiro"> | <img src="team/jmoreira.jpg" align="center" width="128px" alt="João Moreira"> |
 | :--------------------: | :--------------------: | :------------------------: | :---------------------: |
 | **Alcino Cunha**       | **António Lopes**      | **Bruno Monteiro**         | **João Mendes Moreira** |
 | Library design         | Integrator & Developer | UX Designer                | Project Leader          |
