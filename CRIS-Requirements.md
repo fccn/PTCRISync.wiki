@@ -1,7 +1,7 @@
 Requirements for CRIS services
 ================
 
-PTCRISync should be used by CRIS service managers and developers who wish to reduce the burden of research output management between several platforms and systems. It can also be used by services that wish to keep their research outputs actively and incrementally synchronized with ORCID.
+PTCRISync should be used by CRIS service managers and developers who wish to reduce the burden of research output management involving the synchronization of several platforms and systems. It can also be used by services that wish to keep their research outputs actively and incrementally synchronized with ORCID.
 
 ## Communication with ORCID
 
