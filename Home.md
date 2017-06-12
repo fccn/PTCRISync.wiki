@@ -17,6 +17,7 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [Import updates](Import-Updates)
 - [Import invalid](Import-Invalid)
 - [Import counter](Import-Counter)
+- [Group works](Group-Works)
 
 
 ### Technical Details
