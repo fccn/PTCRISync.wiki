@@ -36,6 +36,7 @@ PTCRISync should be used by CRIS service managers and developers who wish to use
 * Synchronization [scenarios](Scenarios) to clarify the procedures' behavior and can used as test cases for implementations.
 
 ### Further reading
+* A divulgation [post](http://orcid.org/blog/2017/05/30/collect-connect-sync-ptcris-synchronization-framework) for the framework at ORCID
 * Technical [documentation](http://haslab.github.io/PTCRISync/)
 * The [published description](https://f1000research.com/articles/4-181/) of the PTCRIS framework
 * The [methodology](Methodology) followed in the development of PTCRISync
