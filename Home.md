@@ -37,5 +37,5 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [Certified implementations](Implementations)
 - [Team](Team)
 - Development [methodology](Methodology)
-- [Contact](ptcrisync@googlegroups.com)
+- [Contact](mailto:ptcrisync@googlegroups.com)
 - [Media](https://ptcris.pt/category/noticias/)
