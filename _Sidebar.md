@@ -3,8 +3,8 @@
 **PTCRISync**
 - [Overview](Overview)
 - [Architecture](Architecture)
-- [ORCID Service](ORCID-Overview)
-- [CRIS Requirements](CRIS-Requirements)
+- [ORCID service](ORCID-Overview)
+- [CRIS requirements](CRIS-Requirements)
 - [Synchronization procedures](Procedures)
 - [Implementation guidelines](Interface)
 
@@ -14,6 +14,7 @@
 - [Import updates](Import-Updates)
 - [Import invalid](Import-Invalid)
 - [Import counter](Import-Counter)
+- [Group works](Group-Works)
 
 **Technical Details**
 - [PTCRISync as a library](Library)
@@ -32,5 +33,5 @@
 - [Implementations](Implementations)
 - [Team](Team)
 - [Methodology](Methodology)
-- [Contacts](Contacts)
+- [Contact us](mailto:ptcrisync@googlegroups.com)
 - [Media](https://ptcris.pt/category/noticias/)
