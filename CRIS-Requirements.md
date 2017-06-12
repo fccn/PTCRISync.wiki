@@ -1,11 +1,11 @@
 Requirements for CRIS services
 ================
 
-(Which services should use PTCRISync)
+PTCRISync should be used by CRIS service managers and developers who wish to reduce the burden of research output management between several platforms and systems. It can also be used by services that wish to keep their research outputs actively and incrementally synchronized with ORCID.
 
 ## Communication with ORCID
 
-A CRIS service interested in using PTCRISync to synchronize it research outputs should register for the ORCID Member API, which allows clients to modify information of an ORCID's user's profile (rather than only reading). The client secret provided to the CRIS should then be used to request to the user an authorization code. For the purpose of PTCRISync, the scope of this request must be at least `/activities/update`, otherwise the procedures will not be able to update the user's ORCID profile. Moreover, `/read-limited` privileges are also recommended, otherwise activities with limited visibility may affect the correctness of the synchronization procedures. For an overview of ORCID concepts and procedures relevant to PTCRISync, see [here](ORCID-Overview).
+A CRIS service interested in using PTCRISync to synchronize its research outputs should register for the ORCID Member API, which allows clients to modify information of an ORCID's user's profile (rather than only reading). The client secret provided to the CRIS should then be used to request to the user an authorization code. For the purpose of PTCRISync, the scope of this request must be at least `/activities/update`, otherwise the procedures will not be able to update the user's ORCID profile. Moreover, `/read-limited` privileges are also recommended, otherwise activities with limited visibility may affect the correctness of the synchronization procedures. For an overview of ORCID concepts and procedures relevant to PTCRISync, see [here](ORCID-Overview).
 
 PTCRISync acts on the profile level, and thus the ORCID iD of the user whose profiles are to be synchronized must be known. It is assumed that the interested CRIS service has external mechanisms to retrieve and persists the ORCID iD of their users.
 
