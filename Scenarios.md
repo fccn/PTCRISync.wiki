@@ -1,1 +1,1 @@
-20 usage scenarios (TODO).
+This page is work in progress, please refer to the original (deprecated) technical [report](https://github.com/fccn/PTCRISync/wiki/tech/report_v0_4_3.pdf).
