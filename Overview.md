@@ -26,7 +26,7 @@ The main challenge in the design of this framework stems from fundamental differ
 * Synchronize research activities other than productions/works (WIP)
 
 ### Who should use it
-PTCRISync should be used by CRIS service managers and developers who wish to reduce the burden of research output management between several platforms and systems. It can also be used by services that wish to keep their research outputs actively and incrementally synchronized with ORCID.
+PTCRISync should be used by CRIS service managers and developers who wish to reduce the burden of research output management involving the synchronization of several platforms and systems. It can also be used by services that wish to keep their research outputs actively and incrementally synchronized with ORCID.
 
 ### Where to start
 * The [architecture](Architecture) of PTCRISync
