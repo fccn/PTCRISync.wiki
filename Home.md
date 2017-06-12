@@ -19,7 +19,6 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [Import counter](Import-Counter)
 - [Group works](Group-Works)
 
-
 ### Technical Details
 - [PTCRISync as a library](Library)
 - [PTCRISync as a service](Service)
