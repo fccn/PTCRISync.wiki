@@ -1,3 +1,3 @@
-A set of 20 synchronization scenarios was agreed between all the stakeholders to establish the base behaviour of the synchronization procedures and to be used as test cases throughout the development of the framework. These were automatically generated from the [formalization](https://github.com/fccn/PTCRISync/wiki/tech/ptcris_v0_4_3.als) of the framework requirements. They can be used to clarify the behaviour of the synchronization procedures to interested services.
+A set of 20 synchronization scenarios was agreed between all the stakeholders to establish the base behaviour of the synchronization procedures and to be used as test cases throughout the development of the framework. These were automatically generated from the [formalization](tech/ptcris_v0_4_3.als) of the framework requirements. They can be used to clarify the behaviour of the synchronization procedures to interested services.
 
-This page is work in progress, please refer to the original (deprecated) technical [report](https://github.com/fccn/PTCRISync/wiki/tech/report_v0_4_3.pdf).
+This page is work in progress, please refer to the original (deprecated) technical [report](tech/report_v0_4_3.pdf).
