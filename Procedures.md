@@ -1,12 +1,12 @@
 Synchronization Procedures
 =============
 
-This section specifies the synchronization procedures that allows a PTCRIS service to keep a user’s profile consistent with the one at ORCID. 
+This section specifies the synchronization procedures that allow a CRIS service to keep a user’s profile consistent with the one at ORCID. 
 
 ## Overview
-(_wip_)
 
-The procedures can be used to synchronize the profiles according to two different modes:
+The procedures can be used to synchronize the profiles according to two different modes: one for importing information from the remote ORCID profile and another for exporting information from the local profile. These can be used independently depending on the needs of the interested service.
+
 ### Import
 
 This mode aims to harvest new research outputs from ORCID, namely new publications and new external identifiers of known publications. The general principle is that every external identifier in an ORCID profile should be harvested. The synchronization procedure supporting this mode is semi-automatic, based on a notification system, allowing the user to select which outputs or UIDs he wishes to add to his PTCRIS profile. 
