@@ -19,7 +19,7 @@ These procedures do not change the input CRIS user profile and manage only the w
 
 ### Sync
 
-These modes are supported by separate synchronization procedures, [export](Export-Works) for the former and [import works](Import-Works) and [updates](Import-Updates) for the latter. A CRIS service may choose to implement only one of the modes (e.g., RCAAP is only concerned with exporting outputs, while the SARIs are concerned with harvesting outputs) or the conjunction of both (e.g., the CV management system DeGóis). In the latter case, export procedures must be executed prior to import procedures, since running the former procedure may change the grouping of works (see the notes on [scheduling](Procedures#scheduling) below). 
+These modes are supported by separate synchronization procedures, [export](Export-Works) for the former and [import works](Import-Works) and [updates](Import-Updates) for the latter. A CRIS service may choose to implement only one of the modes (e.g., RCAAP is only concerned with exporting outputs, while the SARIs are concerned with harvesting outputs) or the conjunction of both (e.g., the CV management system DeGóis). In the latter case, export procedures must be executed prior to import procedures, since running the former may change the grouping of works which affects the outcome of the latter (see the notes on [scheduling](Procedures#scheduling) below). 
 
 ## Group merging
 
@@ -43,17 +43,16 @@ As of PTCRISync v1.0, to pass the quality criteria, a work must have:
 * the publication year (unless the work is a _data set_ or _research technique_)
 
 ## Scheduling
-(_wip_)
 
 Each service is free to choose when to run the synchronization procedures, as long as inconsistencies in the profiles are eventually resolved within a reasonable delay. The export procedures should also be [executed prior](Procedures#sync) to the import procedures, in order to guarantee the consistency of the import results.
 
-In general, the import procedures need only be run when the user is managing the list of synchronized works, since these notifications are volatile and need not be persisted. The lighter import counter should be run otherwise.
+In general, the import procedures need only be run when the user is managing the [list of synchronized works](Interface), since these notifications are volatile and need not be persisted. The lighter import counter should be run to assess whether there are pending import notifications.
 
-The export procedure, in contrast, needs to be run to keep the ORCID profile synchronized with the list of local productions selected to be actively synchronized. Ideally it should be run when this list is updated, when any work of that list is modified, or when the ORCID profile is updated (in particular, if works sourced by the local service were deleted). 
+The export procedure, in contrast, needs to be run to keep the ORCID profile synchronized with the list of local productions selected to be actively synchronized. Ideally it should be run when this selection list is updated, when any work of that list is modified, or when the ORCID profile is updated (in particular, if works sourced by the local service were deleted). 
 
-One possible choice would be to run the procedures periodically in the specified order (export, then import) in batch mode, thus avoiding possible delays that can negatively affect the user interface. Premium ORCID members could also trigger the synchronization based on [Webhooks Change Notifications](https://members.orcid.org/api/tutorial-webhooks) from ORCID, by registering to be notified when a user profile changes. 
+One possible choice is to run the procedures periodically in the specified order (export, then import) in batch mode, thus avoiding possible delays that can negatively affect the user interface. Premium ORCID members could also trigger the synchronization based on [Webhooks Change Notifications](https://members.orcid.org/api/tutorial-webhooks) from ORCID, by registering to be notified when a user profile is changed. 
 
-Another sensible choice would be to run the import procedures at the begin of a user session and the export procedure at the end. This ensures that the visible parts of the profiles are consistent when the user is logged out, but that whenever he logs in again the correct notifications are shown. We believe that invoking the synchronization procedures every time the user performs an edit within a session may be counterproductive, as new notifications might keep popping-in and confuse the user. Similarly to distributed systems, the goal of the synchronization framework is to ensure eventual consistency and not necessarily real-time strong consistency among all services.
+Another reasonable choice would be to run the import procedures at the begin of a user session and the export procedure at the end. This ensures that the visible parts of the profiles are consistent when the user is logged out, but that whenever he logs in again the correct notifications are shown. We believe that invoking the synchronization procedures every time the user performs an edit within a session may be counterproductive, as new notifications might keep popping-in and confuse the user. Similarly to distributed systems, the goal of the synchronization framework is to ensure eventual consistency and not necessarily real-time strong consistency among all services.
 
 The scheduling employed in the [reference implementation](Interface) is the following:
 - The import works procedure is run whenever the user opens the synchronization page or updates the list of works being synchronized. The notification provided by import works are volatile, and need only be generated when the user is inspecting the synchronization pane. The same applies to the import invalids procedure. (The import counter can be run before since it is used to warn the user in its homepage.)
