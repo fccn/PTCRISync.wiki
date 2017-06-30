@@ -14,7 +14,7 @@ These procedures do not change the ORCID user profile, managing only the notific
 
 ### Export 
 
-This mode is targeted at CRIS services that intend to be ORCID sources and export their productions to ORCID ([export works](Export-Works)), ensuring that other CRIS services can harvest them. The general principle is that every production selected to be exported in the CRIS profile should be inserted as a new work in the ORCID profile and then automatically kept up-to-date. 
+This mode is targeted at CRIS services that intend to be ORCID sources and export their productions to ORCID ([`export works`](Export-Works)), ensuring that other CRIS services can harvest them. The general principle is that every production selected to be exported in the CRIS profile should be inserted as a new work in the ORCID profile and then automatically kept up-to-date. 
 These procedures do not change the input CRIS user profile and manage only the works on the remote ORCID profile whose source is the CRIS service (it does not have the ability to modify works sourced by other services or change which activity is selected as preferred in a group).
 
 ### Sync
@@ -32,7 +32,7 @@ To synchronize CRIS profiles with ORCID profiles, ORCID work groups must be merg
 
 ## Quality criteria
 
-Every PTCRISync procedure relies on a quality criteria over the productions that are to be synchronized, both for the remote ORCID works that are to be imported and for the local CRIS productions that are to be exported. An alternative import procedure ([import invalid](Import-Invalid)) is provided to harvest productions considered invalid, warning the user about problematic entries in the ORCID profile.
+Every PTCRISync procedure relies on a quality criteria over the productions that are to be synchronized, both for the remote ORCID works that are to be imported and for the local CRIS productions that are to be exported. An alternative import procedure ([`import invalid`](Import-Invalid)) is provided to harvest productions considered invalid, warning the user about problematic entries in the ORCID profile.
 
 To promote the performance of the procedures, this criteria are defined solely over the work summaries returned by the ORCID API, and not over the full works (which would require additional calls to the API). 
 
@@ -55,9 +55,9 @@ One possible choice is to run the procedures periodically in the specified order
 Another reasonable choice would be to run the import procedures at the begin of a user session and the export procedure at the end. This ensures that the visible parts of the profiles are consistent when the user is logged out, but that whenever he logs in again the correct notifications are shown. We believe that invoking the synchronization procedures every time the user performs an edit within a session may be counterproductive, as new notifications might keep popping-in and confuse the user. Similarly to distributed systems, the goal of the synchronization framework is to ensure eventual consistency and not necessarily real-time strong consistency among all services.
 
 The scheduling employed in the [reference implementation](Interface) is the following:
-- The import works procedure is run whenever the user opens the synchronization page or updates the list of works being synchronized. The notification provided by import works are volatile, and need only be generated when the user is inspecting the synchronization pane. The same applies to the import invalids procedure. (The import counter is run before since it is used to warn the user in its homepage.)
-- The import updates procedure is run in background in a periodic basis. This procedure does not require input from the user, and simply harvests meta-data from the ORCID profile and automatically updates the local productions.
-- The export works must be run before any of the import procedures in order for them to produce consistent results. 
+- The `import works` procedure is run whenever the user opens the synchronization page or updates the list of works being synchronized. The notification provided by this procedure are volatile, and need only be generated when the user is inspecting the synchronization pane. The same applies to the `import invalid` procedure. (The `import counter` is run before since it is used to warn the user in its homepage.)
+- The `import updates` procedure is run in background in a periodic basis. This procedure does not require input from the user, and simply harvests meta-data from the ORCID profile and automatically updates the local productions.
+- The `export works` must be run before any of the import procedures in order for them to produce consistent results. 
 Thus, the procedure is run in background periodically (prior to the import updates) and whenever the synchronization menu is accessed/updated (prior to the import works/invalids).
 
 ## Correctness
