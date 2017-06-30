@@ -46,7 +46,7 @@ As of PTCRISync v1.0, to pass the quality criteria, a work must have:
 
 Each service is free to choose when to run the synchronization procedures, as long as inconsistencies in the profiles are eventually resolved within a reasonable delay. The export procedures should also be [executed prior](Procedures#sync) to the import procedures, in order to guarantee the consistency of the import results.
 
-In general, the import procedures need only be run when the user is managing the [list of synchronized works](Interface), since these notifications are volatile and need not be persisted. The lighter import counter should be run to assess whether there are pending import notifications.
+In general, the import procedures need only be run when the user is managing the [list of synchronized works](Interface), since these notifications are volatile and need not be persisted. A lighter method for detecting possible pending import notifications is also provided ([`import counter`](Import-Counter)], which should be run otherwise.
 
 The export procedure, in contrast, needs to be run to keep the ORCID profile synchronized with the list of local productions selected to be actively synchronized. Ideally it should be run when this selection list is updated, when any work of that list is modified, or when the ORCID profile is updated (in particular, if works sourced by the local service were deleted). 
 
