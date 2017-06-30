@@ -3,7 +3,7 @@ group works
 
 ([_javadoc_](http://fccn.github.io/PTCRISync/pt/ptcris/PTCRISGrouper.html#group-java.util.Collection-pt.ptcris.merge.ActivityComparator-))
 
-Groups a set of local works provided by the CRIS, given a comparison criteria and similarity threshold.
+Groups a set of local works provided by the CRIS, given a comparison criteria and similarity threshold. The procedure is identically to that implemented internally by ORCID if the comparator considers similar works that share at least one external identifier. 
 
 ### Requires
 
