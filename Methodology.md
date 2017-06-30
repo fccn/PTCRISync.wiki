@@ -1,3 +1,3 @@
-The development of PTCRISync followed a formal development methodology in order to guarantee the "well-behavedness" of the synchronization procedures. Details can be found in the following open [publication](http://dx.doi.org/10.12688/f1000research.6499.1).
+The development of PTCRISync followed a formal development methodology in order to guarantee the "well-behavedness" of the synchronization procedures. Details can be found in the following open publication. 
 
-J. M. Moreira, A. Cunha and N. Macedo. __An ORCID based synchronization framework for a national CRIS ecosystem__. _F1000Research_ 2015, 4:181 (doi: 10.12688/f1000research.6499.1)
+* J. M. Moreira, A. Cunha and N. Macedo. __An ORCID based synchronization framework for a national CRIS ecosystem__. _F1000Research_ 2015, 4:181 (doi: [10.12688/f1000research.6499.1](http://dx.doi.org/10.12688/f1000research.6499.1))
