@@ -9,17 +9,17 @@ The procedures can be used to synchronize the profiles according to two differen
 
 ### Import
 
-This mode aims to harvest new research outputs from ORCID, namely new publications ([`import works`](Import-Works)) and new external identifiers of known publications. The general principle is that every external identifier in an ORCID profile should be harvested. The synchronization procedure supporting this mode is semi-automatic, based on a notification system, allowing the user to select which outputs or external identifiers he wishes to add to his PTCRIS profile. 
+This mode aims to harvest new research outputs from ORCID, namely new publications ([`import works`](Import-Works)) and new external identifiers of known publications ([`import updates`](Import-Updates)). The general principle is that every external identifier in an ORCID profile should be harvested. The synchronization procedure supporting this mode is semi-automatic, based on a notification system, allowing the user to select which outputs or external identifiers he wishes to add to his PTCRIS profile. 
 These procedures do not change the ORCID user profile, managing only the notifications of the input CRIS profile. This semi-automatic approach provides the user with valuable information while still allowing him to control the updates that are effectively applied to the local profile. This design decision is due to the fact that the ORCID user profile may contain erroneous information (for example, erroneous meta-data), and, as such, the propagation of such errors to the CRIS profile is avoided, giving the opportunity for the user to clean-up his ORCID profile beforehand (for example, deleting incorrect works or creating new versions with corrected meta-data). 
 
 ### Export 
 
-This mode is targeted at CRIS services that intend to be ORCID sources and export their productions to ORCID, ensuring that other CRIS services can harvest them. The general principle is that every production selected to be exported in the CRIS profile should be inserted as a new work in the ORCID profile and then automatically kept up-to-date. 
+This mode is targeted at CRIS services that intend to be ORCID sources and export their productions to ORCID ([export works](Export-Works)), ensuring that other CRIS services can harvest them. The general principle is that every production selected to be exported in the CRIS profile should be inserted as a new work in the ORCID profile and then automatically kept up-to-date. 
 These procedures do not change the input CRIS user profile and manage only the works on the remote ORCID profile whose source is the CRIS service (it does not have the ability to modify works sourced by other services or change which activity is selected as preferred in a group).
 
 ### Sync
 
-These modes are supported by separate synchronization procedures, [export](Export-Works) for the former and [import works](Import-Works) and [updates](Import-Updates) for the latter. A CRIS service may choose to implement only one of the modes (e.g., RCAAP is only concerned with exporting outputs, while the SARIs are concerned with harvesting outputs) or the conjunction of both (e.g., the CV management system DeGóis). In the latter case, export procedures must be executed prior to import procedures, since running the former may change the grouping of works which affects the outcome of the latter (see the notes on [scheduling](Procedures#scheduling) below). 
+These modes are supported by separate synchronization procedures so that a CRIS service may choose to implement only one of the modes (e.g., RCAAP is only concerned with exporting outputs, while the SARIs are concerned with harvesting outputs) or the conjunction of both (e.g., the CV management system DeGóis). In the latter case, export procedures must be executed prior to import procedures, since running the former may change the grouping of works which affects the outcome of the latter (see the notes on [scheduling](Procedures#scheduling) below). 
 
 ## Group merging
 
@@ -32,7 +32,7 @@ To synchronize CRIS profiles with ORCID profiles, ORCID work groups must be merg
 
 ## Quality criteria
 
-Every PTCRISync procedure relies on a quality criteria over the productions that are to be synchronized, both for the remote ORCID works that are to be imported and for the local CRIS productions that are to be exported. An alternative import procedure is provided to harvest productions considered invalid, warning the user about problematic entries in the ORCID profile.
+Every PTCRISync procedure relies on a quality criteria over the productions that are to be synchronized, both for the remote ORCID works that are to be imported and for the local CRIS productions that are to be exported. An alternative import procedure ([import invalid](Import-Invalid)) is provided to harvest productions considered invalid, warning the user about problematic entries in the ORCID profile.
 
 To promote the performance of the procedures, this criteria are defined solely over the work summaries returned by the ORCID API, and not over the full works (which would require additional calls to the API). 
 
