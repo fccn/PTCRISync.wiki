@@ -9,7 +9,7 @@ The procedures can be used to synchronize the profiles according to two differen
 
 ### Import
 
-This mode aims to harvest new research outputs from ORCID, namely new publications and new external identifiers of known publications. The general principle is that every external identifier in an ORCID profile should be harvested. The synchronization procedure supporting this mode is semi-automatic, based on a notification system, allowing the user to select which outputs or external identifiers he wishes to add to his PTCRIS profile. 
+This mode aims to harvest new research outputs from ORCID, namely new publications ([`import works`](Import-Works)) and new external identifiers of known publications. The general principle is that every external identifier in an ORCID profile should be harvested. The synchronization procedure supporting this mode is semi-automatic, based on a notification system, allowing the user to select which outputs or external identifiers he wishes to add to his PTCRIS profile. 
 These procedures do not change the ORCID user profile, managing only the notifications of the input CRIS profile. This semi-automatic approach provides the user with valuable information while still allowing him to control the updates that are effectively applied to the local profile. This design decision is due to the fact that the ORCID user profile may contain erroneous information (for example, erroneous meta-data), and, as such, the propagation of such errors to the CRIS profile is avoided, giving the opportunity for the user to clean-up his ORCID profile beforehand (for example, deleting incorrect works or creating new versions with corrected meta-data). 
 
 ### Export 
@@ -32,7 +32,7 @@ To synchronize CRIS profiles with ORCID profiles, ORCID work groups must be merg
 
 ## Quality criteria
 
-Every PTCRISync procedure relies on a quality criteria over the productions that are to be synchronized, both for the remote ORCID works that are to be imported and for the local CRIS productions that are to be exported.
+Every PTCRISync procedure relies on a quality criteria over the productions that are to be synchronized, both for the remote ORCID works that are to be imported and for the local CRIS productions that are to be exported. An alternative import procedure is provided to harvest productions considered invalid, warning the user about problematic entries in the ORCID profile.
 
 To promote the performance of the procedures, this criteria are defined solely over the work summaries returned by the ORCID API, and not over the full works (which would require additional calls to the API). 
 
