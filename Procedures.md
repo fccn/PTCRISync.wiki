@@ -58,7 +58,7 @@ The scheduling employed in the [reference implementation](Interface) is the foll
 - The `import works` procedure is run whenever the user opens the synchronization page or updates the list of works being synchronized. The notification provided by this procedure are volatile, and need only be generated when the user is inspecting the synchronization pane. The same applies to the `import invalid` procedure. (The `import counter` is run before since it is used to warn the user in its homepage.)
 - The `import updates` procedure is run in background in a periodic basis. This procedure does not require input from the user, and simply harvests meta-data from the ORCID profile and automatically updates the local productions.
 - The `export works` must be run before any of the import procedures in order for them to produce consistent results. 
-Thus, the procedure is run in background periodically (prior to the import updates) and whenever the synchronization menu is accessed/updated (prior to the import works/invalids).
+Thus, the procedure is run in background periodically (prior to the `import updates`) and whenever the synchronization menu is accessed/updated (prior to the `import works`/`invalid`).
 
 ## Correctness
 
