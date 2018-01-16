@@ -3,6 +3,9 @@
 ## Welcome to the PTCRISync wiki!
 This wiki is designed to provide documentation regarding the PTCRISync framework.
 
+[![PTCRISync introduction](../images/PTCRISync-video-thumbnail.png)](https://vimeo.com/251179542)
+
+
 ### The Framework
 - [Overview](Overview)
 - [Architecture](Architecture)
@@ -31,6 +34,10 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 - [Published description](https://f1000research.com/articles/4-181/)
 - Formal consistency model ([v0.4.3](tech/ptcris_v0_4_3.als))
 - Technical report (superseded by this wiki, [v0.4.3](tech/report_v0_4_3.pdf))
+
+### Demo
+
+[![PTCRISync introduction](../images/PTCRISync-video-thumbnail-2.png)](https://vimeo.com/251312395)
 
 ### About
 - [Certified implementations](Implementations)
