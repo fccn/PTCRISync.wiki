@@ -3,7 +3,7 @@
 ## Welcome to the PTCRISync wiki!
 This wiki is designed to provide documentation regarding the PTCRISync framework.
 
-[![PTCRISync introduction](../images/PTCRISync-video-thumbnail.png)](https://vimeo.com/251179542)
+[![PTCRISync introduction](images/PTCRISync-video-thumbnail.png)](https://vimeo.com/251179542)
 
 
 ### The Framework
@@ -37,7 +37,7 @@ This wiki is designed to provide documentation regarding the PTCRISync framework
 
 ### Demo
 
-[![PTCRISync introduction](../images/PTCRISync-video-thumbnail-2.png)](https://vimeo.com/251312395)
+[![PTCRISync introduction](images/PTCRISync-video-thumbnail-2.png)](https://vimeo.com/251312395)
 
 ### About
 - [Certified implementations](Implementations)
