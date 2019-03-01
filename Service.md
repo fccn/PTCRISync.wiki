@@ -1,1 +1,4 @@
-How to use PTCRISync as a service (TODO).
+PTCRISync SaaS it's a RESTful API mediator for your software. This solution enables any non-Java software to communicate and synchronize Orcid data using the PTCRISync Java library.
+PTCRISync SaaS is also a standalone service that can be installed and configured on your local server, providing the PTCRISync available methods (Import/Export) and enabling your application to synchronize data with Orcid using the PTCRISync java library (https://ptcris.pt/en/hub-ptcris-en/) and the Orcid Java Client (https://gitlab.fccn.pt/dev-degois/orcid-java-client).
+
+Please, check our sandbox service: https://sandbox-sync.ptcris.pt/
